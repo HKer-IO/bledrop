@@ -73,21 +73,26 @@ pub unsafe extern "C" fn bledrop_call(
 #[cfg(feature = "jni")]
 #[no_mangle]
 pub extern "system" fn Java_org_bledrop_Core_call<'l>(
-    env: jni::JNIEnv<'l>,
+    mut env: jni::EnvUnowned<'l>,
     _class: jni::objects::JClass<'l>,
     request: jni::objects::JByteArray<'l>,
 ) -> jni::sys::jbyteArray {
-    let reply = match env.convert_byte_array(&request) {
-        Ok(request) => std::panic::catch_unwind(|| match std::str::from_utf8(&request) {
-            Ok(request) => call(request),
-            Err(_) => json!({"err": "request is not UTF-8"}).to_string(),
-        })
-        .unwrap_or_else(|_| json!({"err": "internal error"}).to_string()),
-        Err(_) => json!({"err": "request is not a byte array"}).to_string(),
-    };
-    env.byte_array_from_slice(reply.as_bytes())
-        .map(|a| a.into_raw())
-        .unwrap_or(std::ptr::null_mut())
+    let outcome = env.with_env(|env| -> jni::errors::Result<_> {
+        let reply = match env.convert_byte_array(&request) {
+            Ok(request) => std::panic::catch_unwind(|| match std::str::from_utf8(&request) {
+                Ok(request) => call(request),
+                Err(_) => json!({"err": "request is not UTF-8"}).to_string(),
+            })
+            .unwrap_or_else(|_| json!({"err": "internal error"}).to_string()),
+            Err(_) => json!({"err": "request is not a byte array"}).to_string(),
+        };
+        Ok(env.byte_array_from_slice(reply.as_bytes())?.into_raw())
+    });
+    // A reply that could not be made into a Java array comes back as null, as before.
+    match outcome.into_outcome() {
+        jni::Outcome::Ok(array) => array,
+        _ => std::ptr::null_mut(),
+    }
 }
 
 /// Free a reply from [`bledrop_call`].
