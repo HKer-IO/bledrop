@@ -19,7 +19,7 @@ Sidepass is a bar widget with a panel, and a background service that runs the `b
 ## Install
 
 ```bash
-omarchy plugin add https://github.com/zerg000000/sidepass-omarchy --enable
+omarchy plugin add https://github.com/HKer-IO/sidepass-omarchy --enable
 ```
 
 Click the mark in the bar and turn receiving on.
@@ -51,7 +51,7 @@ Files are saved to `~/Downloads`.
 
 ### Commands, keys and the Omarchy menu
 
-The plugin answers `omarchy-shell io.github.zerg000000.sidepass <command>`:
+The plugin answers `omarchy-shell io.github.hker-io.sidepass <command>`:
 
 | Command | Does |
 |---|---|
@@ -64,15 +64,15 @@ The plugin answers `omarchy-shell io.github.zerg000000.sidepass <command>`:
 Keys, in `~/.config/hypr/bindings.lua` (pick any free keys):
 
 ```lua
-o.bind("SUPER + ALT + N", "Sidepass", { panel = "io.github.zerg000000.sidepass" })
-o.bind("SUPER + ALT + SHIFT + N", "Send clipboard with Sidepass", "omarchy-shell io.github.zerg000000.sidepass sendClipboard")
+o.bind("SUPER + ALT + N", "Sidepass", { panel = "io.github.hker-io.sidepass" })
+o.bind("SUPER + ALT + SHIFT + N", "Send clipboard with Sidepass", "omarchy-shell io.github.hker-io.sidepass sendClipboard")
 ```
 
 Omarchy menu: plugins cannot add menu rows, so add these yourself under **Share**, inside the braces of `~/.config/omarchy/extensions/omarchy-menu.jsonc`. They hide themselves once the plugin is removed.
 
 ```jsonc
-"trigger.share.sidepass-clipboard": {"icon":"󰑫","label":"Clipboard with Sidepass","when":"[[ -d $HOME/.config/omarchy/plugins/io.github.zerg000000.sidepass ]]","action":"omarchy-shell io.github.zerg000000.sidepass sendClipboard"},
-"trigger.share.sidepass-files": {"icon":"󰑫","label":"Files with Sidepass","when":"[[ -d $HOME/.config/omarchy/plugins/io.github.zerg000000.sidepass ]]","action":"omarchy-shell io.github.zerg000000.sidepass sendFiles"},
+"trigger.share.sidepass-clipboard": {"icon":"󰑫","label":"Clipboard with Sidepass","when":"[[ -d $HOME/.config/omarchy/plugins/io.github.hker-io.sidepass ]]","action":"omarchy-shell io.github.hker-io.sidepass sendClipboard"},
+"trigger.share.sidepass-files": {"icon":"󰑫","label":"Files with Sidepass","when":"[[ -d $HOME/.config/omarchy/plugins/io.github.hker-io.sidepass ]]","action":"omarchy-shell io.github.hker-io.sidepass sendFiles"},
 ```
 
 ## Settings
@@ -114,7 +114,7 @@ Put the result on your `PATH` as `bledropd`, or set **Custom bledropd path** to 
 ## Remove
 
 ```bash
-omarchy plugin remove io.github.zerg000000.sidepass --yes
+omarchy plugin remove io.github.hker-io.sidepass --yes
 ```
 
 The receiver stops by itself within half a minute. To forget this computer's key and paired devices as well, delete `~/.config/bledrop` and `~/.local/state/sidepass`.

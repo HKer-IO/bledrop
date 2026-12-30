@@ -6,7 +6,7 @@ are taken seriously. Thank you for reporting them privately.
 ## Reporting a vulnerability
 
 Use GitHub's private reporting: the repository's **Security** tab, then **Report a
-vulnerability** ([direct link](https://github.com/zerg000000/bledrop/security/advisories/new)).
+vulnerability** ([direct link](https://github.com/HKer-IO/bledrop/security/advisories/new)).
 Please do not open a public issue, pull request or discussion for it.
 
 Include what you can:
