@@ -167,9 +167,9 @@ Item {
     }
   }
 
-  // omarchy-shell io.github.zerg000000.sidepass <method> [arg], for keybindings and scripts.
+  // omarchy-shell io.github.hker-io.sidepass <method> [arg], for keybindings and scripts.
   ShellIpc {
-    target: "io.github.zerg000000.sidepass"
+    target: "io.github.hker-io.sidepass"
 
     // The same key=value lines as `bledropd status`, as last read.
     function status(): string {

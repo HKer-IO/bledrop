@@ -6,7 +6,7 @@ import "Model.js" as Model
 
 Panel {
   id: root
-  moduleName: "io.github.zerg000000.sidepass"
+  moduleName: "io.github.hker-io.sidepass"
   manageIpc: false
 
   property var anchorItem: null

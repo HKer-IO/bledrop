@@ -6,12 +6,12 @@ import "Model.js" as Model
 
 BarWidget {
   id: root
-  moduleName: "io.github.zerg000000.sidepass"
+  moduleName: "io.github.hker-io.sidepass"
 
   // Service.qml owns bledropd and the status poll. Each bar on each monitor
   // builds its own copy of this widget; they all read the one service.
   readonly property var service: root.bar && root.bar.shell
-    ? root.bar.shell.serviceFor("io.github.zerg000000.sidepass") : null
+    ? root.bar.shell.serviceFor("io.github.hker-io.sidepass") : null
   readonly property var status: service ? service.status : Model.parseStatus("")
   readonly property string bledropdPath: service ? service.bledropdPath : "bledropd"
 

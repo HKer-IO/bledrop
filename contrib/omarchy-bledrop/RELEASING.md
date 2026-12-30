@@ -4,7 +4,7 @@ Monorepo-only notes. `README.md` is the public page of the plugin repo and is wr
 
 ## Layout
 
-The public plugin is the generated repository `zerg000000/sidepass-omarchy`, never edited by hand. `release.sh` builds it from this folder and the daemon's source:
+The public plugin is the generated repository `HKer-IO/sidepass-omarchy`, never edited by hand. `release.sh` builds it from this folder and the daemon's source:
 
 | Here | There |
 |---|---|
@@ -14,14 +14,14 @@ The public plugin is the generated repository `zerg000000/sidepass-omarchy`, nev
 | `native/{core,host,linux}`, `vectors/`, `i18n/`, `SPEC.md` | `src/`, minus `desktop-test/` and `packaging/` |
 | | `bin/bledropd.<arch>` built from that `src/`, and `bin/SHA256SUMS` |
 
-The ID `io.github.zerg000000.sidepass` is permanent once listed. It must not change again.
+The ID `io.github.hker-io.sidepass` is permanent once listed. It must not change again.
 
 ## Dev loop (on the Omarchy machine)
 
 ```bash
 contrib/omarchy-bledrop/package.sh                 # release.sh --dev into native/linux/dist/omarchy-bledrop
 omarchy plugin add native/linux/dist/omarchy-bledrop --yes --enable   # first time
-omarchy plugin update io.github.zerg000000.sidepass --yes             # after that
+omarchy plugin update io.github.hker-io.sidepass --yes             # after that
 omarchy-restart-shell                              # if the service failed to load during the update
 ```
 
@@ -59,7 +59,7 @@ Not before a phone sender is public: the README's `TODO(release)` line names the
 
 File the issue at `omacom/omarchy-plugin-marketplace` (`issues/new?template=submit-plugin.yml`):
 
-- Repository URL: `https://github.com/zerg000000/sidepass-omarchy`
+- Repository URL: `https://github.com/HKer-IO/sidepass-omarchy`
 - Category: `Productivity`
 - Tags: `bar`, `quickshell`
 - Maintainer notes: the bundled `bin/bledropd.x86_64` is built from `src/` in the same commit (`cd src/native/linux && cargo build --release --locked`), checksum in `bin/SHA256SUMS`; a system `bledropd` on `PATH` is used first. It talks to BlueZ over D-Bus as the user, needs no root, and writes only to `~/.config/bledrop`, `~/.local/state/sidepass` and `~/Downloads`.
