@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <!-- bledrop: droplet + quiet BLE arcs. Teal on warm sand. -->
+  <rect width="1024" height="1024" rx="228" fill="#E8E2D6"/>
+  <g fill="#0F6B6B" transform="translate(512 548)">
+    <!-- droplet body (point down), concave top for the arc nest -->
+    <path d="M0 220
+             C-118 220 -210 118 -210 0
+             C-210 -95 -145 -165 -70 -195
+             C-40 -208 -18 -215 0 -215
+             C18 -215 40 -208 70 -195
+             C145 -165 210 -95 210 0
+             C210 118 118 220 0 220Z"/>
+    <!-- inner cut to suggest a drop crown (lighter sand punch via overlap) -->
+  </g>
+  <!-- concave scoop: sand circle bites the top of the drop -->
+  <circle cx="512" cy="360" r="78" fill="#E8E2D6"/>
+  <!-- signal arcs -->
+  <path d="M412 318 C445 288 479 272 512 272 C545 272 579 288 612 318"
+        stroke="#0F6B6B" stroke-width="36" stroke-linecap="round" fill="none"/>
+  <path d="M372 268 C420 222 464 198 512 198 C560 198 604 222 652 268"
+        stroke="#0F6B6B" stroke-width="36" stroke-linecap="round" fill="none"/>
+</svg>

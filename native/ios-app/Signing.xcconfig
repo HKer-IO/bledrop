@@ -1,0 +1,10 @@
+// Code signing for the iPhone app and its share extension.
+//
+// Simulator builds need nothing here. To build for a device, copy
+// Signing.local.xcconfig.example to Signing.local.xcconfig (it is ignored by git)
+// and put your Apple Developer team ID in it. Xcode shows the ID under
+// Settings > Accounts, and developer.apple.com under Membership.
+
+DEVELOPMENT_TEAM =
+
+#include? "Signing.local.xcconfig"

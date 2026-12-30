@@ -1,0 +1,3 @@
+# Cross-building from macOS or Linux: `cargo build --target x86_64-pc-windows-gnu` with mingw-w64.
+[target.x86_64-pc-windows-gnu]
+linker = "x86_64-w64-mingw32-gcc"

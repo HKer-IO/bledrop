@@ -1,0 +1,105 @@
+{
+  "description": "Which bulk HTTP URLs a receiver fetches from (classify_bulk_http_url): local_confirm, or reject. Every platform that fetches checks these.",
+  "address_cases": [
+    {
+      "url": "http://192.168.1.20:8765/b/t1",
+      "decision": "local_confirm",
+      "note": "private IPv4 literal"
+    },
+    {
+      "url": "http://10.0.0.5/x",
+      "decision": "local_confirm",
+      "note": "RFC1918"
+    },
+    {
+      "url": "http://169.254.10.2/x",
+      "decision": "local_confirm",
+      "note": "link-local unicast (not metadata)"
+    },
+    {
+      "url": "http://127.0.0.1:8765/b",
+      "decision": "reject",
+      "note": "loopback literal"
+    },
+    {
+      "url": "http://0.0.0.0/x",
+      "decision": "reject",
+      "note": "unspecified"
+    },
+    {
+      "url": "http://169.254.169.254/latest",
+      "decision": "reject",
+      "note": "cloud metadata IPv4"
+    },
+    {
+      "url": "http://[fd00:ec2::254]/latest",
+      "decision": "reject",
+      "note": "cloud metadata IPv6"
+    },
+    {
+      "url": "http://[::1]/x",
+      "decision": "reject",
+      "note": "IPv6 loopback"
+    },
+    {
+      "url": "http://[fe80::1]/x",
+      "decision": "local_confirm",
+      "note": "IPv6 link-local"
+    },
+    {
+      "url": "http://8.8.8.8/x",
+      "decision": "reject",
+      "note": "public IP literal"
+    },
+    {
+      "url": "http://files.example/b",
+      "decision": "reject",
+      "note": "public DNS over http"
+    },
+    {
+      "url": "https://files.example/b",
+      "decision": "reject",
+      "note": "a host name is refused, https or not"
+    },
+    {
+      "url": "http://localhost:8765/b",
+      "decision": "reject",
+      "note": "localhost name"
+    },
+    {
+      "url": "ftp://192.168.1.20/x",
+      "decision": "reject",
+      "note": "bad scheme"
+    },
+    {
+      "url": "http://user:pass@192.168.1.20/x",
+      "decision": "reject",
+      "note": "userinfo (also fails is_url)"
+    },
+    {
+      "url": "https://[::ffff:169.254.169.254]/x",
+      "decision": "reject",
+      "note": "IPv4-mapped metadata"
+    },
+    {
+      "url": "http://100.63.255.255/x",
+      "decision": "reject",
+      "note": "just below shared address space (RFC 6598)"
+    },
+    {
+      "url": "http://100.64.0.1/x",
+      "decision": "local_confirm",
+      "note": "shared address space (carrier-grade NAT, overlay networks)"
+    },
+    {
+      "url": "http://100.127.255.254:8765/b",
+      "decision": "local_confirm",
+      "note": "top of shared address space"
+    },
+    {
+      "url": "http://100.128.0.1/x",
+      "decision": "reject",
+      "note": "just above shared address space"
+    }
+  ]
+}

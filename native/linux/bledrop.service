@@ -1,0 +1,15 @@
+# Distro package installs this as /usr/lib/systemd/user/bledrop.service.
+# It does not enable itself. The user opts in with:
+#   systemctl --user enable --now bledrop.service
+[Unit]
+Description=bledrop receiver
+PartOf=graphical-session.target
+After=graphical-session.target
+
+[Service]
+ExecStart=/usr/bin/bledropd
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=graphical-session.target

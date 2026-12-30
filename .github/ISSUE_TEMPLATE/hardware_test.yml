@@ -1,0 +1,52 @@
+name: Hardware test report
+description: You tried two real devices together. Works or not, this helps.
+labels: [hardware-test]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        docs/platform-support.md lists what has been tested. A report for a pair marked "not run" (anything with Windows) is especially useful.
+  - type: input
+    id: sender
+    attributes:
+      label: Sending device
+      description: Model, OS version, app build or commit.
+      placeholder: Pixel 8, Android 16, Sidepass 0.1.0 at commit 3b2bae1
+    validations:
+      required: true
+  - type: input
+    id: receiver
+    attributes:
+      label: Receiving device
+      placeholder: ThinkPad T14, Windows 11 24H2, sidepass.exe at commit 3b2bae1
+    validations:
+      required: true
+  - type: checkboxes
+    id: sent
+    attributes:
+      label: What you sent
+      options:
+        - label: A link
+        - label: Text
+        - label: A secret
+        - label: Files (say the size below)
+        - label: Pairing
+  - type: dropdown
+    id: network
+    attributes:
+      label: Same Wi-Fi?
+      options: ["Yes", "No"]
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Result
+      description: What worked, what did not, and the time the sender reported. Paste the "bledrop timing" line if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs, for anything that failed
+      render: text

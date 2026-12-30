@@ -1,0 +1,62 @@
+name: Bug report
+description: Something does not work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. A security problem goes to the Security tab instead, privately.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: And what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Pair an iPhone with the Mac
+        2. Share a 20 MB video from Photos to the Mac
+        3. Accept on the Mac
+    validations:
+      required: true
+  - type: dropdown
+    id: sender
+    attributes:
+      label: Sending device
+      options: [iPhone or iPad, Android, Mac, Linux, Omarchy, Windows, not a send problem]
+    validations:
+      required: true
+  - type: dropdown
+    id: receiver
+    attributes:
+      label: Receiving device
+      options: [iPhone or iPad, Android, Mac, Linux, Omarchy, Windows, not a send problem]
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: OS versions and app builds
+      description: For example "iOS 26.2, Sidepass 0.1.4 (17); Arch Linux, bledropd at commit 3b2bae1".
+    validations:
+      required: true
+  - type: dropdown
+    id: paired
+    attributes:
+      label: Were the two devices paired?
+      options: ["Yes", "No", "Don't know"]
+  - type: dropdown
+    id: network
+    attributes:
+      label: Were both on the same Wi-Fi?
+      options: ["Yes", "No", "Don't know"]
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: From both sides if you can. docs/development.md says where to find them. Remove anything private first.
+      render: text

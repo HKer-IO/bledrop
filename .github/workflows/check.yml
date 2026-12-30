@@ -1,0 +1,93 @@
+name: check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+# The token can read the code and nothing else; no job here needs more.
+permissions:
+  contents: read
+
+# A new push to a pull request cancels its older run.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  ubuntu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt
+      - name: Install Linux build deps for BlueZ and D-Bus
+        run: sudo apt-get update && sudo apt-get install -y libdbus-1-dev pkg-config
+      - name: check.sh
+        run: bash scripts/check.sh
+
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+      - name: Rust core on macOS
+        run: |
+          for crate in core host; do (cd native/$crate && cargo test); done
+      - name: Swift
+        run: (cd native/ios && swift test)
+      - name: iPhone app tests in a simulator
+        run: |
+          brew install xcodegen
+          scripts/ios-test.sh
+
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+      - name: Windows app on WinRT
+        shell: bash
+        run: |
+          for crate in core host windows; do (cd native/$crate && cargo test); done
+
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          # `tools` package was removed from sdkmanager; install only what AGP needs.
+          packages: platform-tools platforms;android-36 build-tools;35.0.0
+      - name: Gradle unit tests
+        working-directory: native/android
+        run: ./gradlew test --no-daemon
+
+  # Licenses (MIT-compatible only), RustSec advisories and crate sources: deny.toml.
+  cargo-deny:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        crate: [core, host, linux, windows]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: EmbarkStudios/cargo-deny-action@v2
+        with:
+          manifest-path: native/${{ matrix.crate }}/Cargo.toml
+          command: check
+          arguments: --all-features

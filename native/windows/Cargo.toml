@@ -1,0 +1,38 @@
+[package]
+name = "bledrop-windows"
+version = "0.1.0"
+license = "MIT"
+repository = "https://github.com/zerg000000/bledrop"
+edition = "2021"
+description = "Sidepass receiver for Windows: v3 only, found over Bluetooth, run over the local network"
+publish = false
+
+[[bin]]
+name = "sidepass"
+path = "src/main.rs"
+
+# Windows only: elsewhere the binary is a stub that says so.
+[target.'cfg(windows)'.dependencies]
+bledrop-core = { path = "../core" }
+bledrop-host = { path = "../host" }
+hex = "0.4"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "time", "sync", "net"] }
+windows = { version = "0.61", features = [
+    "Devices_Bluetooth",
+    "Devices_Bluetooth_GenericAttributeProfile",
+    "Foundation",
+    "Foundation_Collections",
+    "Storage_Streams",
+    "Win32_Foundation",
+    "Win32_NetworkManagement_IpHelper",
+    "Win32_NetworkManagement_Ndis",
+    "Win32_Networking_NetworkListManager",
+    "Win32_Networking_WinSock",
+    "Win32_System_Com",
+    "Win32_System_DataExchange",
+    "Win32_System_Memory",
+    "Win32_System_Ole",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+] }
+

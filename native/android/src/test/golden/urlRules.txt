@@ -1,0 +1,384 @@
+isUrl(https://example.com/a) = true
+urlAuthority(https://example.com/a) = "example.com"
+isOpenableUrl(https://example.com/a) = true
+classify(https://example.com/a) = REJECT
+isUrl(http://example.com/) = true
+urlAuthority(http://example.com/) = "example.com"
+isOpenableUrl(http://example.com/) = false
+classify(http://example.com/) = REJECT
+isUrl(https://EXAMPLE.com:443/p?q#f) = true
+urlAuthority(https://EXAMPLE.com:443/p?q#f) = "EXAMPLE.com:443"
+isOpenableUrl(https://EXAMPLE.com:443/p?q#f) = true
+classify(https://EXAMPLE.com:443/p?q#f) = REJECT
+isUrl(https://x.co?y) = true
+urlAuthority(https://x.co?y) = "x.co"
+isOpenableUrl(https://x.co?y) = true
+classify(https://x.co?y) = REJECT
+isUrl(https://x.co#y) = true
+urlAuthority(https://x.co#y) = "x.co"
+isOpenableUrl(https://x.co#y) = true
+classify(https://x.co#y) = REJECT
+isUrl(https://) = false
+urlAuthority(https://) = null
+isOpenableUrl(https://) = false
+classify(https://) = REJECT
+isUrl(http://) = false
+urlAuthority(http://) = null
+isOpenableUrl(http://) = false
+classify(http://) = REJECT
+isUrl(http://a) = true
+urlAuthority(http://a) = "a"
+isOpenableUrl(http://a) = false
+classify(http://a) = REJECT
+isUrl(https://a@b/) = false
+urlAuthority(https://a@b/) = null
+isOpenableUrl(https://a@b/) = false
+classify(https://a@b/) = REJECT
+isUrl(https://a/@b) = true
+urlAuthority(https://a/@b) = "a"
+isOpenableUrl(https://a/@b) = false
+classify(https://a/@b) = REJECT
+isUrl(ftp://a.com/) = false
+urlAuthority(ftp://a.com/) = null
+isOpenableUrl(ftp://a.com/) = false
+classify(ftp://a.com/) = REJECT
+isUrl(HTTPS://a.com/) = false
+urlAuthority(HTTPS://a.com/) = null
+isOpenableUrl(HTTPS://a.com/) = false
+classify(HTTPS://a.com/) = REJECT
+isUrl(https://a b/) = false
+urlAuthority(https://a b/) = null
+isOpenableUrl(https://a b/) = false
+classify(https://a b/) = REJECT
+isUrl(https://a.com/é) = false
+urlAuthority(https://a.com/é) = null
+isOpenableUrl(https://a.com/é) = false
+classify(https://a.com/é) = REJECT
+isUrl(https://a.com/{x}) = false
+urlAuthority(https://a.com/{x}) = null
+isOpenableUrl(https://a.com/{x}) = false
+classify(https://a.com/{x}) = REJECT
+isUrl(https://intranet/) = true
+urlAuthority(https://intranet/) = "intranet"
+isOpenableUrl(https://intranet/) = false
+classify(https://intranet/) = REJECT
+isUrl(https://a.local/) = true
+urlAuthority(https://a.local/) = "a.local"
+isOpenableUrl(https://a.local/) = false
+classify(https://a.local/) = REJECT
+isUrl(https://localhost/) = true
+urlAuthority(https://localhost/) = "localhost"
+isOpenableUrl(https://localhost/) = false
+classify(https://localhost/) = REJECT
+isUrl(http://localhost:8080/) = true
+urlAuthority(http://localhost:8080/) = "localhost:8080"
+isOpenableUrl(http://localhost:8080/) = false
+classify(http://localhost:8080/) = REJECT
+isUrl(https://a.localhost:1/) = true
+urlAuthority(https://a.localhost:1/) = "a.localhost:1"
+isOpenableUrl(https://a.localhost:1/) = false
+classify(https://a.localhost:1/) = REJECT
+isUrl(https://LOCALHOST/) = true
+urlAuthority(https://LOCALHOST/) = "LOCALHOST"
+isOpenableUrl(https://LOCALHOST/) = false
+classify(https://LOCALHOST/) = REJECT
+isUrl(https://a:b:c/) = true
+urlAuthority(https://a:b:c/) = "a:b:c"
+isOpenableUrl(https://a:b:c/) = false
+classify(https://a:b:c/) = REJECT
+isUrl(http://:80/) = true
+urlAuthority(http://:80/) = ":80"
+isOpenableUrl(http://:80/) = false
+classify(http://:80/) = REJECT
+isUrl(https://host:/) = true
+urlAuthority(https://host:/) = "host:"
+isOpenableUrl(https://host:/) = false
+classify(https://host:/) = REJECT
+isUrl(https://host:443) = true
+urlAuthority(https://host:443) = "host:443"
+isOpenableUrl(https://host:443) = false
+classify(https://host:443) = REJECT
+isUrl(https://1.2.3/) = true
+urlAuthority(https://1.2.3/) = "1.2.3"
+isOpenableUrl(https://1.2.3/) = false
+classify(https://1.2.3/) = REJECT
+isUrl(https://1.2.3.4.5/) = true
+urlAuthority(https://1.2.3.4.5/) = "1.2.3.4.5"
+isOpenableUrl(https://1.2.3.4.5/) = false
+classify(https://1.2.3.4.5/) = REJECT
+isUrl(https://256.1.1.1/) = true
+urlAuthority(https://256.1.1.1/) = "256.1.1.1"
+isOpenableUrl(https://256.1.1.1/) = false
+classify(https://256.1.1.1/) = REJECT
+isUrl(http://192.168.1.5:8080/b/transfer) = true
+urlAuthority(http://192.168.1.5:8080/b/transfer) = "192.168.1.5:8080"
+isOpenableUrl(http://192.168.1.5:8080/b/transfer) = false
+classify(http://192.168.1.5:8080/b/transfer) = LOCAL_CONFIRM
+isUrl(https://192.168.1.5/) = true
+urlAuthority(https://192.168.1.5/) = "192.168.1.5"
+isOpenableUrl(https://192.168.1.5/) = false
+classify(https://192.168.1.5/) = LOCAL_CONFIRM
+isUrl(http://10.0.0.1) = true
+urlAuthority(http://10.0.0.1) = "10.0.0.1"
+isOpenableUrl(http://10.0.0.1) = false
+classify(http://10.0.0.1) = LOCAL_CONFIRM
+isUrl(http://172.16.0.1/) = true
+urlAuthority(http://172.16.0.1/) = "172.16.0.1"
+isOpenableUrl(http://172.16.0.1/) = false
+classify(http://172.16.0.1/) = LOCAL_CONFIRM
+isUrl(http://172.32.0.1/) = true
+urlAuthority(http://172.32.0.1/) = "172.32.0.1"
+isOpenableUrl(http://172.32.0.1/) = false
+classify(http://172.32.0.1/) = REJECT
+isUrl(http://169.254.1.1/) = true
+urlAuthority(http://169.254.1.1/) = "169.254.1.1"
+isOpenableUrl(http://169.254.1.1/) = false
+classify(http://169.254.1.1/) = LOCAL_CONFIRM
+isUrl(http://169.254.169.254/) = true
+urlAuthority(http://169.254.169.254/) = "169.254.169.254"
+isOpenableUrl(http://169.254.169.254/) = false
+classify(http://169.254.169.254/) = REJECT
+isUrl(http://100.64.0.1/) = true
+urlAuthority(http://100.64.0.1/) = "100.64.0.1"
+isOpenableUrl(http://100.64.0.1/) = false
+classify(http://100.64.0.1/) = LOCAL_CONFIRM
+isUrl(http://100.128.0.1/) = true
+urlAuthority(http://100.128.0.1/) = "100.128.0.1"
+isOpenableUrl(http://100.128.0.1/) = false
+classify(http://100.128.0.1/) = REJECT
+isUrl(http://127.0.0.1/) = true
+urlAuthority(http://127.0.0.1/) = "127.0.0.1"
+isOpenableUrl(http://127.0.0.1/) = false
+classify(http://127.0.0.1/) = REJECT
+isUrl(http://127.1.2.3:9/) = true
+urlAuthority(http://127.1.2.3:9/) = "127.1.2.3:9"
+isOpenableUrl(http://127.1.2.3:9/) = false
+classify(http://127.1.2.3:9/) = REJECT
+isUrl(http://0.0.0.0/) = true
+urlAuthority(http://0.0.0.0/) = "0.0.0.0"
+isOpenableUrl(http://0.0.0.0/) = false
+classify(http://0.0.0.0/) = REJECT
+isUrl(http://224.0.0.1/) = true
+urlAuthority(http://224.0.0.1/) = "224.0.0.1"
+isOpenableUrl(http://224.0.0.1/) = false
+classify(http://224.0.0.1/) = REJECT
+isUrl(http://255.255.255.255/) = true
+urlAuthority(http://255.255.255.255/) = "255.255.255.255"
+isOpenableUrl(http://255.255.255.255/) = false
+classify(http://255.255.255.255/) = REJECT
+isUrl(http://8.8.8.8/) = true
+urlAuthority(http://8.8.8.8/) = "8.8.8.8"
+isOpenableUrl(http://8.8.8.8/) = false
+classify(http://8.8.8.8/) = REJECT
+isUrl(https://8.8.8.8/) = true
+urlAuthority(https://8.8.8.8/) = "8.8.8.8"
+isOpenableUrl(https://8.8.8.8/) = false
+classify(https://8.8.8.8/) = REJECT
+isUrl(http://[]/) = true
+urlAuthority(http://[]/) = "[]"
+isOpenableUrl(http://[]/) = false
+classify(http://[]/) = REJECT
+isUrl(http://[x/) = true
+urlAuthority(http://[x/) = "[x"
+isOpenableUrl(http://[x/) = false
+classify(http://[x/) = REJECT
+isUrl(http://[::1]/) = true
+urlAuthority(http://[::1]/) = "[::1]"
+isOpenableUrl(http://[::1]/) = false
+classify(http://[::1]/) = REJECT
+isUrl(https://[::1]:8080/x) = true
+urlAuthority(https://[::1]:8080/x) = "[::1]:8080"
+isOpenableUrl(https://[::1]:8080/x) = false
+classify(https://[::1]:8080/x) = REJECT
+isUrl(http://[::]/) = true
+urlAuthority(http://[::]/) = "[::]"
+isOpenableUrl(http://[::]/) = false
+classify(http://[::]/) = REJECT
+isUrl(http://[fe80::1]/) = true
+urlAuthority(http://[fe80::1]/) = "[fe80::1]"
+isOpenableUrl(http://[fe80::1]/) = false
+classify(http://[fe80::1]/) = LOCAL_CONFIRM
+isUrl(http://[fc00::1]/) = true
+urlAuthority(http://[fc00::1]/) = "[fc00::1]"
+isOpenableUrl(http://[fc00::1]/) = false
+classify(http://[fc00::1]/) = LOCAL_CONFIRM
+isUrl(http://[fd00:ec2::254]/) = true
+urlAuthority(http://[fd00:ec2::254]/) = "[fd00:ec2::254]"
+isOpenableUrl(http://[fd00:ec2::254]/) = false
+classify(http://[fd00:ec2::254]/) = REJECT
+isUrl(http://[FD00:EC2::254]/) = true
+urlAuthority(http://[FD00:EC2::254]/) = "[FD00:EC2::254]"
+isOpenableUrl(http://[FD00:EC2::254]/) = false
+classify(http://[FD00:EC2::254]/) = REJECT
+isUrl(https://[2001:db8::1]/) = true
+urlAuthority(https://[2001:db8::1]/) = "[2001:db8::1]"
+isOpenableUrl(https://[2001:db8::1]/) = false
+classify(https://[2001:db8::1]/) = REJECT
+isUrl(http://[::ffff:169.254.169.254]/) = true
+urlAuthority(http://[::ffff:169.254.169.254]/) = "[::ffff:169.254.169.254]"
+isOpenableUrl(http://[::ffff:169.254.169.254]/) = false
+classify(http://[::ffff:169.254.169.254]/) = REJECT
+isUrl(http://[::ffff:10.0.0.1]/) = true
+urlAuthority(http://[::ffff:10.0.0.1]/) = "[::ffff:10.0.0.1]"
+isOpenableUrl(http://[::ffff:10.0.0.1]/) = false
+classify(http://[::ffff:10.0.0.1]/) = LOCAL_CONFIRM
+isUrl(http://[ff02::1]/) = true
+urlAuthority(http://[ff02::1]/) = "[ff02::1]"
+isOpenableUrl(http://[ff02::1]/) = false
+classify(http://[ff02::1]/) = REJECT
+isUrl(http://[fec0::1]/) = true
+urlAuthority(http://[fec0::1]/) = "[fec0::1]"
+isOpenableUrl(http://[fec0::1]/) = false
+classify(http://[fec0::1]/) = REJECT
+isUrl(https://[::1) = true
+urlAuthority(https://[::1) = "[::1"
+isOpenableUrl(https://[::1) = false
+classify(https://[::1) = REJECT
+isUrl(http://[::1]x/) = true
+urlAuthority(http://[::1]x/) = "[::1]x"
+isOpenableUrl(http://[::1]x/) = false
+classify(http://[::1]x/) = REJECT
+isUrl(http://1.2.3.4:5:6/) = true
+urlAuthority(http://1.2.3.4:5:6/) = "1.2.3.4:5:6"
+isOpenableUrl(http://1.2.3.4:5:6/) = false
+classify(http://1.2.3.4:5:6/) = REJECT
+isUrl(https://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.co/) = true
+urlAuthority(https://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.co/) = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.co"
+isOpenableUrl(https://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.co/) = false
+classify(https://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.co/) = REJECT
+isUrl(https://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.co/) = true
+urlAuthority(https://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.co/) = "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.co"
+isOpenableUrl(https://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.co/) = true
+classify(https://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.co/) = REJECT
+isRefusedIp(example.com) = false
+classifyIpLiteral(example.com) = null
+isRefusedIp(1.2.3.4) = false
+classifyIpLiteral(1.2.3.4) = REJECT
+isRefusedIp(10.1.2.3) = false
+classifyIpLiteral(10.1.2.3) = LOCAL_CONFIRM
+isRefusedIp(192.168.0.1) = false
+classifyIpLiteral(192.168.0.1) = LOCAL_CONFIRM
+isRefusedIp(172.31.255.255) = false
+classifyIpLiteral(172.31.255.255) = LOCAL_CONFIRM
+isRefusedIp(169.254.0.1) = false
+classifyIpLiteral(169.254.0.1) = LOCAL_CONFIRM
+isRefusedIp(169.254.169.254) = true
+classifyIpLiteral(169.254.169.254) = REJECT
+isRefusedIp(100.64.0.1) = false
+classifyIpLiteral(100.64.0.1) = LOCAL_CONFIRM
+isRefusedIp(100.127.255.255) = false
+classifyIpLiteral(100.127.255.255) = LOCAL_CONFIRM
+isRefusedIp(100.63.0.1) = false
+classifyIpLiteral(100.63.0.1) = REJECT
+isRefusedIp(127.0.0.1) = true
+classifyIpLiteral(127.0.0.1) = REJECT
+isRefusedIp(0.0.0.0) = true
+classifyIpLiteral(0.0.0.0) = REJECT
+isRefusedIp(239.1.1.1) = true
+classifyIpLiteral(239.1.1.1) = REJECT
+isRefusedIp(::1) = true
+classifyIpLiteral(::1) = REJECT
+isRefusedIp(::) = true
+classifyIpLiteral(::) = REJECT
+isRefusedIp(fe80::1) = false
+classifyIpLiteral(fe80::1) = LOCAL_CONFIRM
+isRefusedIp(fc00::1) = false
+classifyIpLiteral(fc00::1) = LOCAL_CONFIRM
+isRefusedIp(fd00:ec2::254) = true
+classifyIpLiteral(fd00:ec2::254) = REJECT
+isRefusedIp(FD00:EC2::254) = true
+classifyIpLiteral(FD00:EC2::254) = REJECT
+isRefusedIp(::ffff:169.254.169.254) = true
+classifyIpLiteral(::ffff:169.254.169.254) = REJECT
+isRefusedIp(::FFFF:169.254.169.254) = true
+classifyIpLiteral(::FFFF:169.254.169.254) = REJECT
+isRefusedIp(::ffff:127.0.0.1) = true
+classifyIpLiteral(::ffff:127.0.0.1) = REJECT
+isRefusedIp(::ffff:192.168.1.1) = false
+classifyIpLiteral(::ffff:192.168.1.1) = LOCAL_CONFIRM
+isRefusedIp(2001:db8::1) = false
+classifyIpLiteral(2001:db8::1) = REJECT
+isRefusedIp(ff02::1) = true
+classifyIpLiteral(ff02::1) = REJECT
+isRefusedIp(1.2.3) = false
+classifyIpLiteral(1.2.3) = null
+isRefusedIp(01.2.3.4) = false
+classifyIpLiteral(01.2.3.4) = REJECT
+isRefusedIp(999.1.1.1) = false
+classifyIpLiteral(999.1.1.1) = null
+isRefusedIp() = false
+classifyIpLiteral() = null
+payloadFor("https://a.com/") = Url(body=https://a.com/)
+payloadFor(" https://a.com/
+") = Url(body=https://a.com/)
+payloadFor("https://a.com/") = Url(body=https://a.com/)
+payloadFor("x https://a.com/") = Text(body=x https://a.com/)
+payloadFor("") = Text(body=)
+payloadFor(" https://a.com/") = Text(body= https://a.com/)
+trustedOpen(https://example.com/a) = Reach(plainHttp=false, local=false)
+trustedOpen(http://example.com/) = Reach(plainHttp=true, local=false)
+trustedOpen(https://EXAMPLE.com:443/p?q#f) = Reach(plainHttp=false, local=false)
+trustedOpen(https://x.co?y) = Reach(plainHttp=false, local=false)
+trustedOpen(https://x.co#y) = Reach(plainHttp=false, local=false)
+trustedOpen(https://) = null
+trustedOpen(http://) = null
+trustedOpen(http://a) = Reach(plainHttp=true, local=true)
+trustedOpen(https://a@b/) = null
+trustedOpen(https://a/@b) = Reach(plainHttp=false, local=true)
+trustedOpen(ftp://a.com/) = null
+trustedOpen(HTTPS://a.com/) = null
+trustedOpen(https://a b/) = null
+trustedOpen(https://a.com/é) = null
+trustedOpen(https://a.com/{x}) = null
+trustedOpen(https://intranet/) = Reach(plainHttp=false, local=true)
+trustedOpen(https://a.local/) = Reach(plainHttp=false, local=true)
+trustedOpen(https://localhost/) = null
+trustedOpen(http://localhost:8080/) = null
+trustedOpen(https://a.localhost:1/) = null
+trustedOpen(https://LOCALHOST/) = null
+trustedOpen(https://a:b:c/) = null
+trustedOpen(http://:80/) = null
+trustedOpen(https://host:/) = Reach(plainHttp=false, local=true)
+trustedOpen(https://host:443) = Reach(plainHttp=false, local=true)
+trustedOpen(https://1.2.3/) = null
+trustedOpen(https://1.2.3.4.5/) = null
+trustedOpen(https://256.1.1.1/) = null
+trustedOpen(http://192.168.1.5:8080/b/transfer) = Reach(plainHttp=true, local=true)
+trustedOpen(https://192.168.1.5/) = Reach(plainHttp=false, local=true)
+trustedOpen(http://10.0.0.1) = Reach(plainHttp=true, local=true)
+trustedOpen(http://172.16.0.1/) = Reach(plainHttp=true, local=true)
+trustedOpen(http://172.32.0.1/) = Reach(plainHttp=true, local=false)
+trustedOpen(http://169.254.1.1/) = Reach(plainHttp=true, local=true)
+trustedOpen(http://169.254.169.254/) = null
+trustedOpen(http://100.64.0.1/) = Reach(plainHttp=true, local=true)
+trustedOpen(http://100.128.0.1/) = Reach(plainHttp=true, local=false)
+trustedOpen(http://127.0.0.1/) = null
+trustedOpen(http://127.1.2.3:9/) = null
+trustedOpen(http://0.0.0.0/) = null
+trustedOpen(http://224.0.0.1/) = null
+trustedOpen(http://255.255.255.255/) = null
+trustedOpen(http://8.8.8.8/) = Reach(plainHttp=true, local=false)
+trustedOpen(https://8.8.8.8/) = Reach(plainHttp=false, local=false)
+trustedOpen(http://[]/) = null
+trustedOpen(http://[x/) = null
+trustedOpen(http://[::1]/) = null
+trustedOpen(https://[::1]:8080/x) = null
+trustedOpen(http://[::]/) = null
+trustedOpen(http://[fe80::1]/) = Reach(plainHttp=true, local=true)
+trustedOpen(http://[fc00::1]/) = Reach(plainHttp=true, local=true)
+trustedOpen(http://[fd00:ec2::254]/) = null
+trustedOpen(http://[FD00:EC2::254]/) = null
+trustedOpen(https://[2001:db8::1]/) = Reach(plainHttp=false, local=false)
+trustedOpen(http://[::ffff:169.254.169.254]/) = null
+trustedOpen(http://[::ffff:10.0.0.1]/) = Reach(plainHttp=true, local=true)
+trustedOpen(http://[ff02::1]/) = null
+trustedOpen(http://[fec0::1]/) = Reach(plainHttp=true, local=false)
+trustedOpen(https://[::1) = null
+trustedOpen(http://[::1]x/) = null
+trustedOpen(http://1.2.3.4:5:6/) = null
+trustedOpen(https://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.co/) = null
+trustedOpen(https://aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.co/) = Reach(plainHttp=false, local=false)
+trustedOpen(http://nas/) = Reach(plainHttp=true, local=true)
+trustedOpen(http://nas.local./) = Reach(plainHttp=true, local=true)
+trustedOpen(http://[::ffff:10.0.0.1]:80/) = Reach(plainHttp=true, local=true)
+trustedOpen(http://0x7f.1/) = null

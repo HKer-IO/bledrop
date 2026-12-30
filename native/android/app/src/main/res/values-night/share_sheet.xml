@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sheet_surface">#141922</color>
+    <color name="sheet_page">#0A0C11</color>
+    <color name="sheet_ink">#E6EAF2</color>
+    <color name="sheet_ink_soft">#A3ACBB</color>
+    <color name="sheet_line">#3A4354</color>
+    <color name="sheet_blue">#9DB8FF</color>
+    <color name="sheet_on_blue">#0B1B45</color>
+    <color name="sheet_blue_tint">#232F4D</color>
+    <color name="sheet_row">#1B212C</color>
+    <color name="sheet_warn">#FFB68A</color>
+    <color name="sheet_ok">#7FD6A4</color>
+</resources>

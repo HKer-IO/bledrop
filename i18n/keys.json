@@ -1,0 +1,2284 @@
+{
+  "title.link": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "title.link.trusted": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "title.text": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "title.text.trusted": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "title.secret.unverified": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "title.secret.trusted": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "title.transfer.unverified": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "title.transfer.trusted": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "sender.unnamed": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "link.siteTooLong": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "link.cantOpen": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "link.notEncrypted": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "link.localNetwork": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "senderKey": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "preview.size": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "hidden": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "action.open": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "action.cancel": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "action.copy": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "action.ignore": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "action.accept": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "action.pause": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "action.turnOn": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "action.notNow": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "firstRun": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "copied": {
+    "on": [
+      "desktop",
+      "android",
+      "apple"
+    ]
+  },
+  "fetchFailed": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "fetch.err.unreachable": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "fetch.err.save": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "fetch.err.damaged": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "fetch.err.expired": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "saved": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "pause.ask": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.receivingAs": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.off": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.paused": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.locked": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.away": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.noPrompt": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.key": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.receive": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.resume": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.pause": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.login": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.sendClipboard": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.sendSecret": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.sendFiles": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "tray.quit": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "progress.secret": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "progress.files": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "progress.transfer": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.noReceivers": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.unreachable": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.old": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.pairFirst": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.noPairing": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.bluetooth": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.lost": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.fileChanged": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.busy": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.busyThere": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.tooLarge": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.declined": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.unverified": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.notNearby": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.lanOnly": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.notAccepted": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.unfinished": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.err.refused": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.text.tooLong": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.text.control": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.name": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.nothing": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.nothing.why": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.cant": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.failed": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.sent.link": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.sent.text": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.sent.secret": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.sent.ask": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.sent.files": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.opened.confirmed": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.step.looking": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.step.checking": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.step.choose": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.step.sending": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.step.sendingSecret": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.step.sendingFiles": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.step.holding": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.code.title": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.code.body": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.code.again": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.to": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.others": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "pair.title": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "pair.body": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "pair.done.title": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "pair.done.body": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "pair.failed.title": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "pair.failed.body": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.clip.empty": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.clip.empty.why": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.clip.tooLong": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.clip.control": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.secret.cant": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.secret.failed": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.files.cant": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.files.failed": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.files.none": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.files.badName": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.files.duplicate": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.files.unreadable": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.files.missing": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.files.denied": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.files.notPlain": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.files.tooMany": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.files.unsized": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.files.namesTooLong": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.files.empty": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "send.files.noPicker": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "card.turnOn": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "card.turnOff": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "app.comment": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "firstRun.title": {
+    "on": [
+      "desktop"
+    ]
+  },
+  "app_name": {
+    "on": [
+      "android"
+    ],
+    "translatable": false
+  },
+  "cancel": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "close": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "done": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "allow": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "send": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "save": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "edit": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "try_again": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "look_again": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "turn_on": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "turn_off": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "open_settings": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "ignore": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "accept": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "copy": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "open": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "home_send_files": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "home_files": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "home_send_photos": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "home_photos": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "home_paste_spoken": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "home_paste": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "home_cant_receive": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "home_receive_background": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "home_share_note": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "receive_identity": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s",
+      "2": "s"
+    }
+  },
+  "receive_needs_permission": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "receive_needs_notifications": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "widget_label": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "widget_description": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "widget_receiving": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "widget_needs_permission": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "widget_off": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "edit_hint": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "header_text": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "header_secret": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "secret_hidden": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "d"
+    },
+    "count": 2
+  },
+  "files_count": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "d"
+    },
+    "count": 2
+  },
+  "files_count_size": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "d",
+      "2": "s"
+    },
+    "count": 1,
+    "note": "%2$s is a size, such as 2.0 KB."
+  },
+  "lock_on": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "lock_off": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "unnamed_pc": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "key_line": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    },
+    "note": "%1$s is the 8 hex of a key."
+  },
+  "key_last_used": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "different_key": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "signal_strong": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "signal_fair": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "signal_weak": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "row_spoken": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s",
+      "2": "s",
+      "3": "s"
+    },
+    "note": "A row of the picker for a screen reader: the PC's name, key_line with the key spelled out, a signal."
+  },
+  "row_spoken_last_used": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s",
+      "2": "s",
+      "3": "s"
+    }
+  },
+  "row_spoken_different_key": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s",
+      "2": "s",
+      "3": "s"
+    }
+  },
+  "looking_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "sending_to": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "countdown_spoken": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s",
+      "2": "d"
+    },
+    "count": 2
+  },
+  "change_pc": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "send_now": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "asks_first": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "choose_pc": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "send_to": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "looking_for_more": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "keys_note": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pc_missing": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "preparing_body": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "accept_on": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "offered_body": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "offered_footnote": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "sent_to": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "fetched_them": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "no_pc_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "no_pc_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "bluetooth_off_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "bluetooth_off_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "permission_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "permission_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "permission_refused_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "location_off_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "location_off_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "nothing_to_send": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "no_text_shared": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "no_secret_shared": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "too_long_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "text_too_long": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "secret_too_long": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "cant_send_text": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "cant_send_secret": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "control_characters": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "no_files_shared": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "no_space_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "no_space_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "too_many_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "too_many_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "unreadable_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "unreadable_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "cancelled_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "nothing_was_sent": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "wifi_needed_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "wifi_needed_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "not_taken_title": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "not_taken_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "refused_room_title": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "refused_room_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "refused_busy_title": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "refused_busy_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "cant_look_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "cant_look_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "couldnt_send_to": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "dropped_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "new_key_title": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "new_key_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "key_expected": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "key_now": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "cant_send_to": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "needs_update_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pair_first_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pairing_off_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "channel_sending": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "note": "In the notification of a send, %1$s is a file name or %1$d a number of files, and %2$s a PC."
+  },
+  "channel_sent": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "sending_files_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "preparing_file": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "preparing_files": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "d"
+    },
+    "count": 2
+  },
+  "sending_file": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "sending_files": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "d"
+    },
+    "count": 2
+  },
+  "sending_file_to": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s",
+      "2": "s"
+    }
+  },
+  "sending_files_to": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "d",
+      "2": "s"
+    },
+    "count": 1
+  },
+  "sent_file_to": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s",
+      "2": "s"
+    }
+  },
+  "sent_files_to": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "d",
+      "2": "s"
+    },
+    "count": 1
+  },
+  "stopped_file_to": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s",
+      "2": "s"
+    }
+  },
+  "stopped_files_to": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "d",
+      "2": "s"
+    },
+    "count": 1
+  },
+  "pc_refused_file": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s",
+      "2": "s"
+    }
+  },
+  "pc_refused_files": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "d",
+      "2": "s"
+    },
+    "count": 1
+  },
+  "asking_pc": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "waiting_accept": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "progress_of": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s",
+      "2": "s"
+    },
+    "note": "Sizes: 1.2 GB of 5.0 GB."
+  },
+  "stopped_body": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "pc_refused_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "channel_receiving": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "channel_incoming": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "receive_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "receive_starting": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "receive_as": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s",
+      "2": "s"
+    }
+  },
+  "receive_bluetooth_off": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "receive_paused": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "prompt_text_title": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    },
+    "note": "In what follows %1$s is the sender's name in quotation marks, unless said otherwise."
+  },
+  "prompt_text_title_trusted": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "prompt_link_title": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "prompt_link_title_trusted": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "link_not_encrypted": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "link_local_network": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "prompt_secret_title_trusted": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "prompt_secret_title_unverified": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "prompt_files_title_unverified": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "offer_expired": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "prompt_files_title_trusted": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "prompt_secret_hidden": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "d"
+    },
+    "count": 2
+  },
+  "cut_short": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "d",
+      "2": "d"
+    },
+    "count": 2,
+    "note": "Always more than 240 characters. The plural is the number of lines."
+  },
+  "file_with_size": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s",
+      "2": "s"
+    },
+    "note": "A file name and its size."
+  },
+  "fetch_local": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "note": "%1$s is a URL."
+  },
+  "fetch_bluetooth": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "fetch_unusable": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "sender_key": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    },
+    "note": "%1$s is the 8 hex of a key."
+  },
+  "copied_secret": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "from_sender": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "receiving_from": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "keep_radios_on": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "transfer_refused": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "unsafe_name": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "saved_files": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "d"
+    },
+    "count": 2
+  },
+  "saved_in": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s",
+      "2": "s"
+    },
+    "note": "%1$s is a folder, %2$s the sender's name in quotation marks."
+  },
+  "transfer_failed": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "transfer_failed_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pair_code_title": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "pair_code_body": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "pair_code_again": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pair_code_confirm": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pair_code_field": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "v3_pair_title": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "v3_pair_body": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s",
+      "2": "s"
+    }
+  },
+  "v3_paired_title": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "v3_paired_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "v3_pair_failed_title": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "v3_pair_failed_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pairs_title": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pairs_none": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pair_device": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pair_remove": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pair_remove_title": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "pair_remove_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pair_auto_files": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pair_auto_files_note": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pair_looking": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pair_none_found": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pair_choose": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pair_type_title": {
+    "on": [
+      "android",
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "pair_type_body": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "pair_action": {
+    "on": [
+      "android",
+      "apple"
+    ]
+  },
+  "ios_receive_needs_permission": {
+    "on": [
+      "apple"
+    ]
+  },
+  "ios_permission_body": {
+    "on": [
+      "apple"
+    ]
+  },
+  "ios_permission_refused_body": {
+    "on": [
+      "apple"
+    ]
+  },
+  "ios_stopped_in_background": {
+    "on": [
+      "apple"
+    ]
+  },
+  "ios_location_off_body": {
+    "on": [
+      "apple"
+    ]
+  },
+  "ios_keep_open": {
+    "on": [
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "ios_home_paste_spoken": {
+    "on": [
+      "apple"
+    ]
+  },
+  "ios_home_paste_hint": {
+    "on": [
+      "apple"
+    ]
+  },
+  "ios_type_instead": {
+    "on": [
+      "apple"
+    ]
+  },
+  "ios_photos_unreadable": {
+    "on": [
+      "apple"
+    ]
+  },
+  "ios_files_folder": {
+    "on": [
+      "apple"
+    ]
+  },
+  "ios_photos": {
+    "on": [
+      "apple"
+    ]
+  },
+  "ios_photos_and": {
+    "on": [
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "ios_open_settings": {
+    "on": [
+      "apple"
+    ]
+  },
+  "ios_pair_dropped_body": {
+    "on": [
+      "apple"
+    ],
+    "args": {
+      "1": "s"
+    }
+  },
+  "plist.app.NSBluetoothAlwaysUsageDescription": {
+    "on": [
+      "apple-plist"
+    ]
+  },
+  "plist.app.NSLocalNetworkUsageDescription": {
+    "on": [
+      "apple-plist"
+    ]
+  },
+  "plist.app.NSPhotoLibraryAddUsageDescription": {
+    "on": [
+      "apple-plist"
+    ]
+  },
+  "plist.share.NSBluetoothAlwaysUsageDescription": {
+    "on": [
+      "apple-plist"
+    ]
+  },
+  "plist.share.NSLocalNetworkUsageDescription": {
+    "on": [
+      "apple-plist"
+    ]
+  },
+  "panel.title": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.state.down": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.state.missing": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.state.advertising": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.state.off": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.state.paused": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.state.locked": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.state.away": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.state.noPrompt": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.state.idle": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.turnOn": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.turnOff": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.resume": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.transfer.secret": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.transfer.files": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.transfer.unknown": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.transfer.receiving": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.transfer.fetching": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.transfer.count": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.identity": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.send.clipboard": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.send.files": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.send.filesTitle": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.code.hint": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.code.send": {
+    "on": [
+      "omarchy"
+    ]
+  },
+  "panel.code.cancel": {
+    "on": [
+      "omarchy"
+    ]
+  }
+}

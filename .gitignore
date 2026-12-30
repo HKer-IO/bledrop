@@ -1,0 +1,54 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Local / OS
+.DS_Store
+*.pem
+*.key
+.env
+.env.*
+
+# JS (the Omarchy plugin)
+node_modules/
+package-lock.json
+
+# Receiver identity keys (never commit)
+*.ec.key
+*.pem.key
+
+# Native
+native/ios/.build/
+native/ios/.swiftpm/
+native/ios-app/.derivedData/
+native/ios-app/.derivedData-sim/
+native/ios-app/.derivedData-device/
+native/ios-app/*.xcodeproj/
+native/macos/.build/
+native/macos/.swiftpm/
+native/macos/dist/
+native/linux/dist/
+*.dmg
+native/*/target/
+native/android/.gradle/
+native/android/build/
+native/android/app/build/
+native/android/local.properties
+native/android/.idea/
+*.iml
+
+# Notes kept on a maintainer's machine, not part of the project
+.audit/
+reports/
+research_notes/
+
+# Claude Code: local settings and worktrees (a shared .claude/settings.json may be committed)
+.claude/settings.local.json
+.claude/worktrees/

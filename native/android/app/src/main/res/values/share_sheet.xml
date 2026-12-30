@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sheet_surface">#FAFBFD</color>
+    <color name="sheet_page">#EEF0F4</color>
+    <color name="sheet_ink">#16202E</color>
+    <color name="sheet_ink_soft">#5B6472</color>
+    <color name="sheet_line">#D5DAE1</color>
+    <color name="sheet_blue">#1F4FD8</color>
+    <color name="sheet_on_blue">#FFFFFF</color>
+    <color name="sheet_blue_tint">#E8EEFB</color>
+    <color name="sheet_row">#FFFFFF</color>
+    <color name="sheet_warn">#9A3412</color>
+    <color name="sheet_ok">#1A7F4B</color>
+
+    <style name="Theme.Sidepass.Sheet" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sheet_blue</item>
+        <item name="colorOnPrimary">@color/sheet_on_blue</item>
+        <item name="colorSurface">@color/sheet_surface</item>
+        <item name="colorOnSurface">@color/sheet_ink</item>
+        <item name="colorSecondary">@color/sheet_blue</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:backgroundDimAmount">0.45</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.InputMethod</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.Sidepass.Home" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sheet_blue</item>
+        <item name="colorOnPrimary">@color/sheet_on_blue</item>
+        <item name="colorSurface">@color/sheet_surface</item>
+        <item name="colorOnSurface">@color/sheet_ink</item>
+        <item name="colorSecondary">@color/sheet_blue</item>
+        <item name="android:windowBackground">@color/sheet_page</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Sheet.Button" parent="Widget.MaterialComponents.Button.UnelevatedButton">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+    <style name="Sheet.Button.Quiet" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textColor">@color/sheet_ink</item>
+        <item name="cornerRadius">14dp</item>
+        <item name="strokeColor">@color/sheet_line</item>
+    </style>
+
+    <style name="Sheet.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/sheet_row</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/sheet_line</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="Sheet.Tile" parent="Sheet.Card">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="android:stateListAnimator">@animator/tile_press</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+
+    <style name="Sheet.TileIcon" parent="">
+        <item name="android:layout_width">46dp</item>
+        <item name="android:layout_height">46dp</item>
+        <item name="android:padding">11dp</item>
+        <item name="android:background">@drawable/icon_circle</item>
+        <item name="android:importantForAccessibility">no</item>
+    </style>
+
+    <style name="Sheet.TileLabel" parent="">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">10dp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:textColor">@color/sheet_ink</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Sheet.TextButton" parent="">
+        <item name="android:background">?attr/selectableItemBackground</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:textColor">@color/sheet_blue</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Sheet.Mono" parent="">
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">@color/sheet_ink_soft</item>
+    </style>
+
+    <style name="Sheet.Small" parent="">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/sheet_ink_soft</item>
+        <item name="android:lineSpacingExtra">2sp</item>
+    </style>
+</resources>

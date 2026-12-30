@@ -1,0 +1,24 @@
+# Builds from a checkout: run makepkg with BLEDROP_SRC set to the repository root, as
+# packaging/build.sh does.
+pkgname=bledropd
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="Receive links, text, secrets and files from your phone over Bluetooth"
+arch=('x86_64' 'aarch64')
+url="https://github.com/zerg000000/bledrop"
+license=('MIT')
+depends=('bluez' 'dbus' 'gcc-libs' 'hicolor-icon-theme')
+makedepends=('cargo')
+# ring's assembly does not link under makepkg's LTO flags.
+options=('!lto' '!debug')
+optdepends=('wl-clipboard: copy on Wayland' 'xclip: copy on X11' 'xdg-utils: open links'
+            'zenity: pick files to send' 'kdialog: pick files to send on Plasma')
+
+build() {
+  cd "$BLEDROP_SRC/native/linux"
+  cargo build --release --locked
+}
+
+package() {
+  "$BLEDROP_SRC/native/linux/packaging/stage.sh" "${CARGO_TARGET_DIR:-$BLEDROP_SRC/native/linux/target}/release/bledropd" "$pkgdir"
+}

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>Bledrop</string>
+	<key>CFBundleIdentifier</key>
+	<string>org.bledrop.Bledrop</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Sidepass</string>
+	<key>CFBundleDisplayName</key>
+	<string>Sidepass</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>13.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Sidepass uses Bluetooth to receive links, text, secrets, and files from your phone, and to send them to devices nearby.</string>
+	<key>NSUserNotificationAlertStyle</key>
+	<string>alert</string>
+	<!-- Transfer bulk is often LAN http:// after Accept (SPEC.md §8.4–§8.7). -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Sidepass saves the files your phone sends to your Downloads folder.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Sidepass moves files you accept or send over your local Wi‑Fi.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_http._tcp.</string>
+	</array>
+</dict>
+</plist>

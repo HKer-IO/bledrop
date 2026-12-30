@@ -1,0 +1,173 @@
+name: Sidepass
+options:
+  developmentLanguage: en
+  deploymentTarget:
+    iOS: "16.0"
+  createIntermediateGroups: true
+# Signing: your own Apple team goes in Signing.local.xcconfig (see Signing.xcconfig).
+configFiles:
+  Debug: Signing.xcconfig
+  Release: Signing.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+packages:
+  Bledrop:
+    path: ../ios
+aggregateTargets:
+  # The Rust core (native/core), rebuilt before the app and its extension compile, so a stale
+  # one cannot ship. Xcode's own environment (SDKROOT and the rest) is left out: cargo also
+  # builds build scripts for this Mac, which must not see the iPhone SDK.
+  RustCore:
+    buildScripts:
+      - name: Rust core
+        basedOnDependencyAnalysis: false
+        outputFiles:
+          - $(PROJECT_DIR)/CoreLib/$(PLATFORM_NAME)/libbledrop_core.a
+        script: |
+          env -i HOME="$HOME" USER="$USER" PATH="/usr/bin:/bin:/usr/sbin:/sbin:/opt/homebrew/bin" \
+            bash "$PROJECT_DIR/../../scripts/ios-core.sh" "$PLATFORM_NAME"
+    settings:
+      base:
+        # Not sandboxed: the script writes cargo's target dir, outside the project.
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+        SDKROOT: iphoneos
+        SUPPORTED_PLATFORMS: "iphoneos iphonesimulator"
+targets:
+  Sidepass:
+    type: application
+    platform: iOS
+    scheme:
+      testTargets:
+        - SidepassTests
+        - SidepassUITests
+    sources:
+      - path: Sources
+      - path: Shared
+    entitlements:
+      path: Sources/Sidepass.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.org.bledrop.nearlink
+        keychain-access-groups:
+          - $(AppIdentifierPrefix)org.bledrop.nearlink.shared
+    info:
+      path: Sources/Info.plist
+      properties:
+        CFBundleDisplayName: Sidepass
+        # The languages of Shared/Localization, as Android's res/values-*.
+        CFBundleLocalizations: [en, de, es, fr, ja, ko, pt-BR, zh-Hans, zh-Hant]
+        CFBundleShortVersionString: "0.1.4"
+        CFBundleVersion: "17"
+        UILaunchScreen: {}
+        NSBluetoothAlwaysUsageDescription: Sidepass sends to devices nearby over Bluetooth, and they find this phone the same way when they send to it.
+        NSLocalNetworkUsageDescription: Sidepass sends and receives files over your local Wi‑Fi, after the other side accepts.
+        # Received photos and videos go to Photos, as AirDrop's do (PhotoSaver). Add-only.
+        NSPhotoLibraryAddUsageDescription: Sidepass saves the photos and videos you accept to your library. It cannot see your photos.
+        # Received files show in the Files app under On My iPhone › Sidepass.
+        UIFileSharingEnabled: true
+        AppIdentifierPrefix: $(AppIdentifierPrefix)
+        LSSupportsOpeningDocumentsInPlace: true
+        UIBackgroundModes:
+          - bluetooth-peripheral
+        CFBundleURLTypes:
+          - CFBundleURLName: org.bledrop.share
+            CFBundleURLSchemes:
+              - bledrop-share
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.bledrop.nearlink
+        PRODUCT_NAME: Sidepass
+        MARKETING_VERSION: "0.1.4"
+        CURRENT_PROJECT_VERSION: "17"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        # The Rust core for v3, built into CoreLib by RustCore (scripts/ios-core.sh).
+        "LIBRARY_SEARCH_PATHS[sdk=iphoneos*]": "$(inherited) $(PROJECT_DIR)/CoreLib/iphoneos"
+        "LIBRARY_SEARCH_PATHS[sdk=iphonesimulator*]": "$(inherited) $(PROJECT_DIR)/CoreLib/iphonesimulator"
+        OTHER_LDFLAGS: "$(inherited) -lbledrop_core"
+    dependencies:
+      - target: RustCore
+        link: false
+      - package: Bledrop
+        product: BledropV3
+      - package: Bledrop
+        product: BledropBLE
+      - package: Bledrop
+        product: BledropProtocol
+      - package: Bledrop
+        product: BledropShare
+      - target: SidepassShare
+        embed: true
+  SidepassShare:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: ShareExtension
+        excludes:
+          - Info.plist
+      - path: Shared
+    entitlements:
+      path: ShareExtension/SidepassShare.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.org.bledrop.nearlink
+        keychain-access-groups:
+          - $(AppIdentifierPrefix)org.bledrop.nearlink.shared
+          # The app's own group, where builds before the shared group kept the sender key and
+          # pins: the extension can then move them over itself, and never makes a new key.
+          - $(AppIdentifierPrefix)org.bledrop.nearlink
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.bledrop.nearlink.share
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) APP_EXTENSION"
+        PRODUCT_NAME: SidepassShare
+        INFOPLIST_FILE: ShareExtension/Info.plist
+        MARKETING_VERSION: "0.1.4"
+        CURRENT_PROJECT_VERSION: "17"
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        SKIP_INSTALL: YES
+        LD_RUNPATH_SEARCH_PATHS: "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks"
+        # The Rust core for v3, built into CoreLib by RustCore (scripts/ios-core.sh).
+        "LIBRARY_SEARCH_PATHS[sdk=iphoneos*]": "$(inherited) $(PROJECT_DIR)/CoreLib/iphoneos"
+        "LIBRARY_SEARCH_PATHS[sdk=iphonesimulator*]": "$(inherited) $(PROJECT_DIR)/CoreLib/iphonesimulator"
+        OTHER_LDFLAGS: "$(inherited) -lbledrop_core"
+    dependencies:
+      - target: RustCore
+        link: false
+      - package: Bledrop
+        product: BledropV3
+      - package: Bledrop
+        product: BledropBLE
+      - package: Bledrop
+        product: BledropProtocol
+      - package: Bledrop
+        product: BledropShare
+  SidepassTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.bledrop.nearlink.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+    dependencies:
+      - target: Sidepass
+  SidepassUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: UITests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: org.bledrop.nearlink.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        TEST_TARGET_NAME: Sidepass
+    dependencies:
+      - target: Sidepass

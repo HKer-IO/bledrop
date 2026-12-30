@@ -1,0 +1,56 @@
+[Desktop Entry]
+Type=Application
+Name=Sidepass
+Comment=Send and receive links, text, secrets and files with devices nearby
+Comment[de]=Links, Text, Geheimnisse und Dateien mit Geräten in der Nähe senden und empfangen
+Comment[es]=Envía y recibe enlaces, texto, secretos y archivos con dispositivos cercanos
+Comment[fr]=Envoyez et recevez liens, texte, secrets et fichiers avec les appareils à proximité
+Comment[ja]=近くのデバイスとリンク、テキスト、シークレット、ファイルを送受信
+Comment[ko]=근처 기기와 링크, 텍스트, 비밀, 파일 주고받기
+Comment[pt_BR]=Envie e receba links, texto, segredos e arquivos com dispositivos por perto
+Comment[zh_CN]=与附近的设备收发链接、文本、密文和文件
+Comment[zh_TW]=與附近的裝置收發連結、文字、密文和檔案
+Exec=bledropd
+Icon=bledrop
+Terminal=false
+Categories=Network;
+Keywords=bluetooth;phone;share;clipboard;sidepass;
+StartupNotify=false
+X-GNOME-UsesNotifications=true
+Actions=on;off;pause;
+
+[Desktop Action on]
+Name=Turn receiving on
+Name[de]=Empfang einschalten
+Name[es]=Activar la recepción
+Name[fr]=Activer la réception
+Name[ja]=受信をオンにする
+Name[ko]=수신 켜기
+Name[pt_BR]=Ativar o recebimento
+Name[zh_CN]=开启接收
+Name[zh_TW]=開啟接收
+Exec=bledropd receive on
+
+[Desktop Action off]
+Name=Turn receiving off
+Name[de]=Empfang ausschalten
+Name[es]=Desactivar la recepción
+Name[fr]=Désactiver la réception
+Name[ja]=受信をオフにする
+Name[ko]=수신 끄기
+Name[pt_BR]=Desativar o recebimento
+Name[zh_CN]=关闭接收
+Name[zh_TW]=關閉接收
+Exec=bledropd receive off
+
+[Desktop Action pause]
+Name=Pause for 15 minutes
+Name[de]=15 Minuten pausieren
+Name[es]=Pausar 15 minutos
+Name[fr]=Pause de 15 minutes
+Name[ja]=15 分間一時停止
+Name[ko]=15분간 일시 중지
+Name[pt_BR]=Pausar por 15 minutos
+Name[zh_CN]=暂停 15 分钟
+Name[zh_TW]=暫停 15 分鐘
+Exec=bledropd pause 900

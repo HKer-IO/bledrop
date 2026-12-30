@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.zerg000000.sidepass",
+  "name": "Sidepass",
+  "version": "1.1.0",
+  "author": "bledrop",
+  "license": "MIT",
+  "description": "Receive links, text, secrets and files from your phone over Bluetooth.",
+  "kinds": ["bar-widget", "service"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml",
+    "service": "Service.qml"
+  },
+  "barWidget": {
+    "displayName": "Sidepass",
+    "description": "Receiving status and switch",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "refreshIntervalSec": 5,
+      "bledropdPath": ""
+    },
+    "schema": [
+      {
+        "key": "refreshIntervalSec",
+        "type": "integer",
+        "label": "Check every (seconds)",
+        "min": 2,
+        "max": 120,
+        "step": 1,
+        "defaultValue": 5
+      },
+      {
+        "key": "bledropdPath",
+        "type": "string",
+        "label": "Custom bledropd path (empty uses the built-in one)",
+        "defaultValue": ""
+      }
+    ]
+  }
+}

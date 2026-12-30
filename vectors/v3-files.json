@@ -1,0 +1,33 @@
+{
+  "bulk_key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "cases": [
+    {
+      "body": "0683ec16ecdd9c43a073bd8767955c19",
+      "body_len": 16,
+      "body_sha256": "6a4a7a845ceec4c8dec47e1184bd2bcffbd7178dd83739a295b862ec202f9e07",
+      "last_tag": "0683ec16ecdd9c43a073bd8767955c19",
+      "plain_len": 0
+    },
+    {
+      "body": "0ebdb7ddb18da714f573c54a32b3fcb28d8638cc24",
+      "body_len": 21,
+      "body_sha256": "f354fe6e7a34b8248f9fdd69a193476766fb36f69eea1822160689fe2e280162",
+      "last_tag": "8da714f573c54a32b3fcb28d8638cc24",
+      "plain_len": 5
+    },
+    {
+      "body_len": 65552,
+      "body_sha256": "224cffe68369db098039d6030e75aab73913c571667e012972e416f1c259db22",
+      "last_tag": "35c6b1ab5a94d1328d5760ce7efced31",
+      "plain_len": 65536
+    },
+    {
+      "body_len": 65573,
+      "body_sha256": "f7c19a231960b5d7e82c7b711c02c164790f0cb6ff4504063d15b5c315c77521",
+      "last_tag": "d3dd645e9c1d08c58252a9b7b73bf633",
+      "plain_len": 65541
+    }
+  ],
+  "chunk": 65536,
+  "description": "v3 files body (SPEC.md §8.3): 64 KiB chunks, AES-256-GCM, nonce 0^32 || u64 BE index, AD 0x01 on the last chunk else 0x00. Plaintext byte i is i mod 251."
+}

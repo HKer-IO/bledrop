@@ -1,0 +1,34 @@
+[package]
+name = "bledrop-core"
+version = "0.1.0"
+license = "MIT"
+repository = "https://github.com/zerg000000/bledrop"
+edition = "2021"
+description = "bledrop protocol core: the v3 records, pairing, the files body, and the text and address rules"
+publish = false
+
+[lib]
+crate-type = ["rlib", "cdylib", "staticlib"]
+
+[dependencies]
+aes-gcm = "0.10"
+subtle = "2"
+hex = "0.4"
+hkdf = "0.12"
+p256 = { version = "0.14", features = ["ecdh", "pkcs8", "pem", "group-digest", "getrandom"] }
+hmac = "0.12"
+zeroize = "1"
+regex = "1"
+serde_json = "1"
+sha2 = "0.10"
+ml-kem = "0.3.4"
+ciborium = "0.2.2"
+getrandom = "0.2"
+jni = { version = "0.21", optional = true, default-features = false }
+
+[features]
+# The Android entry point, `org.bledrop.Core.call`.
+jni = ["dep:jni"]
+
+[dev-dependencies]
+snow = { version = "0.10", features = ["use-p256"] }

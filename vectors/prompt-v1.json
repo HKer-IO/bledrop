@@ -1,0 +1,510 @@
+{
+  "description": "Shared prompt field vectors for Python prompt.model() and Swift PromptModel. Fingerprint display is always 8 lowercase hex digits. A url case with sender_key_fingerprint is a signed link whose key is pinned (SPEC section 7.2); a receiver passes no fingerprint for any other link. open_explicit, when true, means Open takes an explicit control and a click on the prompt body does not open (SPEC section 9); it is false when absent.",
+  "rules": {
+    "preview_chars": 300,
+    "site_open_max": 64,
+    "fingerprint_digits": 8,
+    "fingerprint_case": "lower",
+    "timeout_seconds": 60
+  },
+  "cases": [
+    {
+      "id": "url-short",
+      "from": "amu",
+      "type": "url",
+      "body": "https://example.com/articles/42?ref=share",
+      "expect": {
+        "title": "Link from \"amu\" (not paired)",
+        "site": "example.com",
+        "preview": "https://example.com/articles/42?ref=share",
+        "truncated": false,
+        "chars": 41,
+        "lines": 1,
+        "open": true,
+        "body_lines": [
+          "example.com",
+          "https://example.com/articles/42?ref=share"
+        ]
+      }
+    },
+    {
+      "id": "url-unnamed",
+      "from": "",
+      "type": "url",
+      "body": "https://a.test/",
+      "expect": {
+        "title": "Link from an unnamed device (not paired)",
+        "site": "a.test",
+        "preview": "https://a.test/",
+        "truncated": false,
+        "chars": 15,
+        "lines": 1,
+        "open": true,
+        "body_lines": [
+          "a.test",
+          "https://a.test/"
+        ]
+      }
+    },
+    {
+      "id": "url-long-site",
+      "from": "Pixel",
+      "type": "url",
+      "body": "https://abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijk.example/x",
+      "expect": {
+        "title": "Link from \"Pixel\" (not paired)",
+        "site": "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijk.example",
+        "preview": "https://abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijk.example/x",
+        "truncated": false,
+        "chars": 81,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijk.example",
+          "Site name too long to show.",
+          "https://abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyzabcdefghijk.example/x"
+        ]
+      }
+    },
+    {
+      "id": "text-short",
+      "from": "amu",
+      "type": "text",
+      "body": "hello",
+      "expect": {
+        "title": "Text from \"amu\" (not paired)",
+        "site": null,
+        "preview": "hello",
+        "truncated": false,
+        "chars": 5,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "hello"
+        ]
+      }
+    },
+    {
+      "id": "text-paired",
+      "from": "desk",
+      "type": "text",
+      "body": "hello",
+      "sender_key_fingerprint": "a1b2c3d4",
+      "expect": {
+        "title": "Text from \"desk\" (paired)",
+        "site": null,
+        "preview": "hello",
+        "truncated": false,
+        "chars": 5,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "hello"
+        ]
+      }
+    },
+    {
+      "id": "text-truncated-bidi",
+      "from": "desk",
+      "type": "text",
+      "body": "ok‮SECRET",
+      "expect": {
+        "title": "Text from \"desk\" (not paired)",
+        "site": null,
+        "preview": "ok[U+202E]SECRET",
+        "truncated": false,
+        "chars": 9,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "ok[U+202E]SECRET"
+        ]
+      }
+    },
+    {
+      "id": "url-http-no-open",
+      "from": "amu",
+      "type": "url",
+      "body": "http://example.com/",
+      "expect": {
+        "title": "Link from \"amu\" (not paired)",
+        "site": "example.com",
+        "preview": "http://example.com/",
+        "truncated": false,
+        "chars": 19,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "example.com",
+          "Can't open here. Copy instead.",
+          "http://example.com/"
+        ]
+      }
+    },
+    {
+      "id": "url-localhost-no-open",
+      "from": "amu",
+      "type": "url",
+      "body": "https://localhost/admin",
+      "expect": {
+        "title": "Link from \"amu\" (not paired)",
+        "site": "localhost",
+        "preview": "https://localhost/admin",
+        "truncated": false,
+        "chars": 23,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "localhost",
+          "Can't open here. Copy instead.",
+          "https://localhost/admin"
+        ]
+      }
+    },
+    {
+      "id": "url-short-loopback-no-open",
+      "from": "amu",
+      "type": "url",
+      "body": "https://127.1:8443/",
+      "expect": {
+        "title": "Link from \"amu\" (not paired)",
+        "site": "127.1:8443",
+        "preview": "https://127.1:8443/",
+        "truncated": false,
+        "chars": 19,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "127.1:8443",
+          "Can't open here. Copy instead.",
+          "https://127.1:8443/"
+        ]
+      }
+    },
+    {
+      "id": "url-hex-loopback-no-open",
+      "from": "amu",
+      "type": "url",
+      "body": "https://0x7f.1/",
+      "expect": {
+        "title": "Link from \"amu\" (not paired)",
+        "site": "0x7f.1",
+        "preview": "https://0x7f.1/",
+        "truncated": false,
+        "chars": 15,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "0x7f.1",
+          "Can't open here. Copy instead.",
+          "https://0x7f.1/"
+        ]
+      }
+    },
+    {
+      "id": "url-trailing-dot-loopback-no-open",
+      "from": "amu",
+      "type": "url",
+      "body": "https://127.0.0.1./admin",
+      "expect": {
+        "title": "Link from \"amu\" (not paired)",
+        "site": "127.0.0.1.",
+        "preview": "https://127.0.0.1./admin",
+        "truncated": false,
+        "chars": 24,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "127.0.0.1.",
+          "Can't open here. Copy instead.",
+          "https://127.0.0.1./admin"
+        ]
+      }
+    },
+    {
+      "id": "url-localhost-dot-no-open",
+      "from": "amu",
+      "type": "url",
+      "body": "https://localhost./admin",
+      "expect": {
+        "title": "Link from \"amu\" (not paired)",
+        "site": "localhost.",
+        "preview": "https://localhost./admin",
+        "truncated": false,
+        "chars": 24,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "localhost.",
+          "Can't open here. Copy instead.",
+          "https://localhost./admin"
+        ]
+      }
+    },
+    {
+      "id": "secret-copy-only",
+      "from": "amu",
+      "type": "secret",
+      "body": "door-code-4821",
+      "expect": {
+        "title": "Secret from \"amu\" (not paired)",
+        "site": null,
+        "preview": "14 characters, hidden",
+        "truncated": false,
+        "chars": 14,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "14 characters, hidden"
+        ]
+      }
+    },
+    {
+      "id": "url-https-trusted-body-open",
+      "from": "amu",
+      "type": "url",
+      "body": "https://example.com/",
+      "sender_key_fingerprint": "e758e735",
+      "expect": {
+        "title": "Link from \"amu\" (paired)",
+        "site": "example.com",
+        "preview": "https://example.com/",
+        "truncated": false,
+        "chars": 20,
+        "lines": 1,
+        "open": true,
+        "body_lines": [
+          "example.com",
+          "Sender key e758e735",
+          "https://example.com/"
+        ]
+      }
+    },
+    {
+      "id": "url-http-trusted-open",
+      "from": "amu",
+      "type": "url",
+      "body": "http://example.com/",
+      "sender_key_fingerprint": "e758e735",
+      "expect": {
+        "title": "Link from \"amu\" (paired)",
+        "site": "example.com",
+        "preview": "http://example.com/",
+        "truncated": false,
+        "chars": 19,
+        "lines": 1,
+        "open": true,
+        "open_explicit": true,
+        "body_lines": [
+          "example.com",
+          "Not encrypted (http).",
+          "Sender key e758e735",
+          "http://example.com/"
+        ]
+      }
+    },
+    {
+      "id": "url-private-ip-trusted-open",
+      "from": "amu",
+      "type": "url",
+      "body": "http://192.168.1.50:8080/",
+      "sender_key_fingerprint": "e758e735",
+      "expect": {
+        "title": "Link from \"amu\" (paired)",
+        "site": "192.168.1.50:8080",
+        "preview": "http://192.168.1.50:8080/",
+        "truncated": false,
+        "chars": 25,
+        "lines": 1,
+        "open": true,
+        "open_explicit": true,
+        "body_lines": [
+          "192.168.1.50:8080",
+          "Not encrypted (http).",
+          "On your local network.",
+          "Sender key e758e735",
+          "http://192.168.1.50:8080/"
+        ]
+      }
+    },
+    {
+      "id": "url-https-private-ip-trusted-open",
+      "from": "amu",
+      "type": "url",
+      "body": "https://10.0.0.2/",
+      "sender_key_fingerprint": "e758e735",
+      "expect": {
+        "title": "Link from \"amu\" (paired)",
+        "site": "10.0.0.2",
+        "preview": "https://10.0.0.2/",
+        "truncated": false,
+        "chars": 17,
+        "lines": 1,
+        "open": true,
+        "open_explicit": true,
+        "body_lines": [
+          "10.0.0.2",
+          "On your local network.",
+          "Sender key e758e735",
+          "https://10.0.0.2/"
+        ]
+      }
+    },
+    {
+      "id": "url-dot-local-trusted-open",
+      "from": "amu",
+      "type": "url",
+      "body": "http://nas.local/",
+      "sender_key_fingerprint": "e758e735",
+      "expect": {
+        "title": "Link from \"amu\" (paired)",
+        "site": "nas.local",
+        "preview": "http://nas.local/",
+        "truncated": false,
+        "chars": 17,
+        "lines": 1,
+        "open": true,
+        "open_explicit": true,
+        "body_lines": [
+          "nas.local",
+          "Not encrypted (http).",
+          "On your local network.",
+          "Sender key e758e735",
+          "http://nas.local/"
+        ]
+      }
+    },
+    {
+      "id": "url-single-label-trusted-open",
+      "from": "amu",
+      "type": "url",
+      "body": "http://nas/",
+      "sender_key_fingerprint": "e758e735",
+      "expect": {
+        "title": "Link from \"amu\" (paired)",
+        "site": "nas",
+        "preview": "http://nas/",
+        "truncated": false,
+        "chars": 11,
+        "lines": 1,
+        "open": true,
+        "open_explicit": true,
+        "body_lines": [
+          "nas",
+          "Not encrypted (http).",
+          "On your local network.",
+          "Sender key e758e735",
+          "http://nas/"
+        ]
+      }
+    },
+    {
+      "id": "url-loopback-trusted-no-open",
+      "from": "amu",
+      "type": "url",
+      "body": "http://127.0.0.1/",
+      "sender_key_fingerprint": "e758e735",
+      "expect": {
+        "title": "Link from \"amu\" (paired)",
+        "site": "127.0.0.1",
+        "preview": "http://127.0.0.1/",
+        "truncated": false,
+        "chars": 17,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "127.0.0.1",
+          "Can't open here. Copy instead.",
+          "Sender key e758e735",
+          "http://127.0.0.1/"
+        ]
+      }
+    },
+    {
+      "id": "url-localhost-trusted-no-open",
+      "from": "amu",
+      "type": "url",
+      "body": "http://localhost:3000/",
+      "sender_key_fingerprint": "e758e735",
+      "expect": {
+        "title": "Link from \"amu\" (paired)",
+        "site": "localhost:3000",
+        "preview": "http://localhost:3000/",
+        "truncated": false,
+        "chars": 22,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "localhost:3000",
+          "Can't open here. Copy instead.",
+          "Sender key e758e735",
+          "http://localhost:3000/"
+        ]
+      }
+    },
+    {
+      "id": "url-metadata-trusted-no-open",
+      "from": "amu",
+      "type": "url",
+      "body": "http://169.254.169.254/",
+      "sender_key_fingerprint": "e758e735",
+      "expect": {
+        "title": "Link from \"amu\" (paired)",
+        "site": "169.254.169.254",
+        "preview": "http://169.254.169.254/",
+        "truncated": false,
+        "chars": 23,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "169.254.169.254",
+          "Can't open here. Copy instead.",
+          "Sender key e758e735",
+          "http://169.254.169.254/"
+        ]
+      }
+    },
+    {
+      "id": "url-numeric-host-trusted-no-open",
+      "from": "amu",
+      "type": "url",
+      "body": "http://2130706433/",
+      "sender_key_fingerprint": "e758e735",
+      "expect": {
+        "title": "Link from \"amu\" (paired)",
+        "site": "2130706433",
+        "preview": "http://2130706433/",
+        "truncated": false,
+        "chars": 18,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "2130706433",
+          "Can't open here. Copy instead.",
+          "Sender key e758e735",
+          "http://2130706433/"
+        ]
+      }
+    },
+    {
+      "id": "url-signed-unpinned-no-open",
+      "from": "amu",
+      "type": "url",
+      "body": "http://192.168.1.50/",
+      "expect": {
+        "title": "Link from \"amu\" (not paired)",
+        "site": "192.168.1.50",
+        "preview": "http://192.168.1.50/",
+        "truncated": false,
+        "chars": 20,
+        "lines": 1,
+        "open": false,
+        "body_lines": [
+          "192.168.1.50",
+          "Can't open here. Copy instead.",
+          "http://192.168.1.50/"
+        ]
+      }
+    }
+  ]
+}
