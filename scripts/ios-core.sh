@@ -13,6 +13,10 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 # rustup's cargo before any older system one: the core needs edition 2024 crates.
 export PATH="$HOME/.cargo/bin:$PATH"
+# Where rustup keeps its proxies elsewhere (a CI runner, a Homebrew rustup), ask it.
+if ! command -v cargo >/dev/null; then
+  export PATH="$(dirname "$(rustup which cargo)"):$PATH"
+fi
 # The app's own deployment target (project.yml), so the linker does not warn on every object.
 export IPHONEOS_DEPLOYMENT_TARGET=16.0
 cd "$ROOT/native/core"
