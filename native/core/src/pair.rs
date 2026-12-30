@@ -11,7 +11,7 @@
 //! - ACK status=paired: data is `mac_R (32)`
 
 use hkdf::Hkdf;
-use hmac::{Hmac, Mac};
+use hmac::{Hmac, KeyInit, Mac};
 use ml_kem::array::Array;
 use ml_kem::kem::{Ciphertext, Decapsulate, KeyExport};
 use ml_kem::{DecapsulationKey, EncapsulationKey, MlKem768};
@@ -218,7 +218,7 @@ fn mac(
     y_s: &[u8],
     ct: &[u8],
 ) -> [u8; MAC_LEN] {
-    let mut m = <Hmac<Sha256> as Mac>::new_from_slice(confirm).expect("HMAC takes any key");
+    let mut m = <Hmac<Sha256> as KeyInit>::new_from_slice(confirm).expect("HMAC takes any key");
     m.update(&[role]);
     m.update(h);
     m.update(y_r);
