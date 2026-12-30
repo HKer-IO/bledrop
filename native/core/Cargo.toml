@@ -11,7 +11,7 @@ publish = false
 crate-type = ["rlib", "cdylib", "staticlib"]
 
 [dependencies]
-aes-gcm = "0.10"
+aes-gcm = "0.11"
 subtle = "2"
 hex = "0.4"
 hkdf = "0.12"
