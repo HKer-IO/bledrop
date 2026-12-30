@@ -289,7 +289,7 @@ fn after_first(
 }
 
 fn hint(psk: &[u8; PSK_LEN], h: &[u8; 32]) -> [u8; HINT_LEN] {
-    let mut m = <Hmac<Sha256> as Mac>::new_from_slice(psk).expect("HMAC takes any key");
+    let mut m = <Hmac<Sha256> as KeyInit>::new_from_slice(psk).expect("HMAC takes any key");
     m.update(h);
     let full = m.finalize().into_bytes();
     let mut out = [0u8; HINT_LEN];
