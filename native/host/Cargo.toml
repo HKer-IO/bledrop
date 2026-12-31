@@ -2,7 +2,7 @@
 name = "bledrop-host"
 version = "0.1.0"
 license = "MIT"
-repository = "https://github.com/zerg000000/bledrop"
+repository = "https://github.com/HKer-IO/bledrop"
 edition = "2021"
 description = "What every bledrop desktop host shares: key files, pins, the prompt model, and fetching a transfer"
 publish = false

@@ -2,7 +2,7 @@
 name = "bledropd"
 version = "0.1.0"
 license = "MIT"
-repository = "https://github.com/zerg000000/bledrop"
+repository = "https://github.com/HKer-IO/bledrop"
 edition = "2021"
 description = "Linux desktop receiver: BlueZ GATT, notifications, and a user session daemon"
 publish = false

@@ -2,7 +2,7 @@
 name = "bledrop-windows"
 version = "0.1.0"
 license = "MIT"
-repository = "https://github.com/zerg000000/bledrop"
+repository = "https://github.com/HKer-IO/bledrop"
 edition = "2021"
 description = "Sidepass receiver for Windows: v3 only, found over Bluetooth, run over the local network"
 publish = false

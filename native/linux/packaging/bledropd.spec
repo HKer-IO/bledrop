@@ -3,7 +3,7 @@ Version:        %{version}
 Release:        1
 Summary:        Receive links, text, secrets and files from your phone over Bluetooth
 License:        MIT
-URL:            https://github.com/zerg000000/bledrop
+URL:            https://github.com/HKer-IO/bledrop
 Requires:       bluez
 Requires:       hicolor-icon-theme
 Recommends:     wl-clipboard

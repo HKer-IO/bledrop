@@ -42,7 +42,7 @@ The translations were machine-made and have not been reviewed by native speakers
 ## Build it
 
 ```bash
-git clone https://github.com/zerg000000/bledrop.git
+git clone https://github.com/HKer-IO/bledrop.git
 cd bledrop
 scripts/doctor.sh      # what this machine can build, and what to install for the rest
 scripts/check.sh       # the tests a pull request must pass

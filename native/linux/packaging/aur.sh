@@ -29,7 +29,7 @@ done
 command -v makepkg >/dev/null || { echo "aur.sh: needs makepkg (run it on Arch)" >&2; exit 1; }
 
 VERSION="$(sed -n 's/^version = "\(.*\)"/\1/p' "$ROOT/Cargo.toml" | head -1)"
-URL="https://github.com/zerg000000/sidepass-omarchy/archive/refs/tags/bledropd-v$VERSION.tar.gz"
+URL="https://github.com/HKer-IO/sidepass-omarchy/archive/refs/tags/bledropd-v$VERSION.tar.gz"
 mkdir -p "$AURDIR"
 AURDIR="$(cd "$AURDIR" && pwd)"
 FILE="$AURDIR/bledropd-$VERSION.tar.gz"

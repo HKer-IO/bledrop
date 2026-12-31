@@ -6,7 +6,7 @@ You only need the toolchains for the platforms you work on.
 ## 1. Get the code and see what is missing
 
 ```bash
-git clone https://github.com/zerg000000/bledrop.git
+git clone https://github.com/HKer-IO/bledrop.git
 cd bledrop
 scripts/doctor.sh
 ```
