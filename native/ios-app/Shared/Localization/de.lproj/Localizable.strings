@@ -25,6 +25,7 @@
 "home_cant_receive" = "Empfang noch nicht möglich";
 "home_receive_background" = "Im Hintergrund empfangen";
 "home_share_note" = "„Teilen“ in jeder App sendet auch hierüber.";
+"licenses_title" = "Open-Source-Lizenzen";
 "receive_identity" = "Empfang als %1$@, Schlüssel %2$@.";
 "receive_needs_permission" = "Erlaube „Geräte in der Nähe“, damit andere Geräte dieses Telefon finden.";
 "receive_needs_notifications" = "Sidepass braucht Benachrichtigungen, um zu fragen, bevor es etwas behält.";

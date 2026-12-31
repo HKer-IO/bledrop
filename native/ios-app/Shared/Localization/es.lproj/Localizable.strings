@@ -25,6 +25,7 @@
 "home_cant_receive" = "Aún no se puede recibir";
 "home_receive_background" = "Recibir en segundo plano";
 "home_share_note" = "Compartir desde cualquier app también envía aquí.";
+"licenses_title" = "Licencias de código abierto";
 "receive_identity" = "Recibiendo como %1$@, clave %2$@.";
 "receive_needs_permission" = "Permite Dispositivos cercanos para que otros dispositivos encuentren este teléfono.";
 "receive_needs_notifications" = "Sidepass necesita notificaciones para preguntar antes de guardar algo.";

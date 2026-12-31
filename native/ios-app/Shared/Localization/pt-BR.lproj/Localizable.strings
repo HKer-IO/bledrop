@@ -25,6 +25,7 @@
 "home_cant_receive" = "Ainda não é possível receber";
 "home_receive_background" = "Receber em segundo plano";
 "home_share_note" = "Compartilhar, em qualquer app, também envia por aqui.";
+"licenses_title" = "Licenças de código aberto";
 "receive_identity" = "Recebendo como %1$@, chave %2$@.";
 "receive_needs_permission" = "Permita Dispositivos por perto para outros dispositivos encontrarem este telefone.";
 "receive_needs_notifications" = "O Sidepass precisa de notificações para perguntar antes de guardar algo.";

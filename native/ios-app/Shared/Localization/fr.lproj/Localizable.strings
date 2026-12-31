@@ -25,6 +25,7 @@
 "home_cant_receive" = "Réception pas encore possible";
 "home_receive_background" = "Recevoir en arrière-plan";
 "home_share_note" = "Partager depuis toute appli envoie aussi ici.";
+"licenses_title" = "Licences open source";
 "receive_identity" = "Réception sous le nom %1$@, clé %2$@.";
 "receive_needs_permission" = "Autorisez Appareils à proximité pour que les autres appareils trouvent ce téléphone.";
 "receive_needs_notifications" = "Sidepass a besoin des notifications pour demander avant de garder quoi que ce soit.";
