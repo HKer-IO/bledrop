@@ -777,6 +777,12 @@
       "apple"
     ]
   },
+  "licenses_title": {
+    "on": [
+      "android"
+    ],
+    "note": "Link at the bottom of the home screen, and the title of the screen it opens: the licenses of the libraries in the app."
+  },
   "receive_identity": {
     "on": [
       "android",

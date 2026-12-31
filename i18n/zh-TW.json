@@ -155,6 +155,7 @@
   "home_cant_receive": "暫時無法接收",
   "home_receive_background": "在背景接收",
   "home_share_note": "從任何應用程式分享也會傳到這裡。",
+  "licenses_title": "開放原始碼授權",
   "receive_identity": "以 {1} 接收中，金鑰 {2}。",
   "receive_needs_permission": "請允許「鄰近裝置」，其他裝置才能找到這支手機。",
   "receive_needs_notifications": "Sidepass 需要通知，才能在保留任何內容前先詢問。",

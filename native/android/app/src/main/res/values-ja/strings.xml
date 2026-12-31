@@ -27,6 +27,7 @@
     <string name="home_cant_receive">まだ受信できません</string>
     <string name="home_receive_background">バックグラウンドで受信</string>
     <string name="home_share_note">どのアプリの共有からも送信できます。</string>
+    <string name="licenses_title">オープンソースライセンス</string>
     <string name="receive_identity">%1$s として受信中、鍵 %2$s。</string>
     <string name="receive_needs_permission">ほかのデバイスがこのスマートフォンを見つけられるよう、「付近のデバイス」を許可してください。</string>
     <string name="receive_needs_notifications">保存前の確認のため、Sidepass には通知が必要です。</string>

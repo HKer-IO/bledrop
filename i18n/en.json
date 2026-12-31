@@ -158,6 +158,7 @@
   "home_cant_receive": "Can't receive yet",
   "home_receive_background": "Receive in background",
   "home_share_note": "Share in any app sends here too.",
+  "licenses_title": "Open-source licenses",
   "receive_identity": "Receiving as {1}, key {2}.",
   "receive_needs_permission": "Allow Nearby devices so other devices can find this phone.",
   "receive_needs_notifications": "Sidepass needs notifications to ask before it keeps anything.",
