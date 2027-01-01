@@ -1,0 +1,25 @@
+Move what's on your phone to the computer next to you, and back: a link, a piece of text, a password, or a few files. No cable, no account, no cloud.
+
+HOW IT WORKS
+• Share from any app, or open Sidepass and tap Files, Photos or Paste.
+• Pick the computer. The one you used last is already chosen.
+• The computer asks before it keeps anything.
+
+Computers can send to your phone too. What arrives waits in a notification until you copy it, open it or save it.
+
+PASSWORDS STAY PRIVATE
+Pair your phone with a computer once, by typing a 6-digit code. After that, a password you send goes only to that computer, end to end encrypted, and arrives as copy-only: it isn't shown in the notification and doesn't land in a chat history.
+
+FILES
+Files go straight to the other device, over your Wi-Fi once accepted, or over Bluetooth when there's no shared network. Nothing passes through a server.
+
+PRIVATE BY DESIGN
+• No account, no sign-in, no servers.
+• No ads, no analytics, no tracking.
+• Everything is encrypted between your two devices.
+• Free and open source (MIT). Anyone can read how it works.
+
+WHAT YOU NEED
+Sidepass on the computer: the Mac menu bar app, or the Linux app (with an Omarchy bar widget). A Windows app that receives over the local network is in testing. All are free at github.com/HKer-IO/bledrop.
+
+Sidepass uses Bluetooth to find computers nearby and to send, and your local network for speed. It works in English, German, Spanish, French, Japanese, Korean, Brazilian Portuguese and Chinese (Simplified and Traditional).

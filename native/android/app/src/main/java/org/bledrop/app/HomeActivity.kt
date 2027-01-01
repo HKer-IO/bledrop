@@ -98,6 +98,9 @@ class HomeActivity : AppCompatActivity() {
             it.feel(Haptic.Tap)
             pairing.showList()
         }
+        findViewById<View>(R.id.licenses).setOnClickListener {
+            startActivity(android.content.Intent(this, LicensesActivity::class.java))
+        }
         findViewById<SwitchMaterial>(R.id.keepReceiving).setOnCheckedChangeListener { button, on ->
             if (!button.isPressed) return@setOnCheckedChangeListener
             keepReceiving(on)

@@ -25,6 +25,7 @@
 "home_cant_receive" = "まだ受信できません";
 "home_receive_background" = "バックグラウンドで受信";
 "home_share_note" = "どのアプリの共有からも送信できます。";
+"licenses_title" = "オープンソースライセンス";
 "receive_identity" = "%1$@ として受信中、鍵 %2$@。";
 "receive_needs_permission" = "ほかのデバイスがこのスマートフォンを見つけられるよう、「付近のデバイス」を許可してください。";
 "receive_needs_notifications" = "保存前の確認のため、Sidepass には通知が必要です。";

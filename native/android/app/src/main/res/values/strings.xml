@@ -28,6 +28,9 @@
     <string name="home_cant_receive">Can\'t receive yet</string>
     <string name="home_receive_background">Receive in background</string>
     <string name="home_share_note">Share in any app sends here too.</string>
+
+    <!-- Link at the bottom of the home screen, and the title of the screen it opens: the licenses of the libraries in the app. On iPhone, for the About screen to come. -->
+    <string name="licenses_title">Open-source licenses</string>
     <string name="receive_identity">Receiving as %1$s, key %2$s.</string>
     <string name="receive_needs_permission">Allow Nearby devices so other devices can find this phone.</string>
     <string name="receive_needs_notifications">Sidepass needs notifications to ask before it keeps anything.</string>

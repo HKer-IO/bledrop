@@ -27,6 +27,7 @@
     <string name="home_cant_receive">Réception pas encore possible</string>
     <string name="home_receive_background">Recevoir en arrière-plan</string>
     <string name="home_share_note">Partager depuis toute appli envoie aussi ici.</string>
+    <string name="licenses_title">Licences open source</string>
     <string name="receive_identity">Réception sous le nom %1$s, clé %2$s.</string>
     <string name="receive_needs_permission">Autorisez Appareils à proximité pour que les autres appareils trouvent ce téléphone.</string>
     <string name="receive_needs_notifications">Sidepass a besoin des notifications pour demander avant de garder quoi que ce soit.</string>

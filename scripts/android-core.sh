@@ -15,6 +15,9 @@ TC="$NDK/toolchains/llvm/prebuilt/$HOST/bin"
 export CC_aarch64_linux_android="$TC/aarch64-linux-android26-clang"
 export AR_aarch64_linux_android="$TC/llvm-ar"
 export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$TC/aarch64-linux-android26-clang"
+# 16 KB pages: Google Play requires it of apps targeting Android 15 and later. NDK r28 and
+# later do this by default; r27 needs it asked for.
+export CARGO_TARGET_AARCH64_LINUX_ANDROID_RUSTFLAGS="${CARGO_TARGET_AARCH64_LINUX_ANDROID_RUSTFLAGS:-} -C link-arg=-Wl,-z,max-page-size=16384"
 cd "$ROOT/native/core"
 cargo build --release --features jni --target aarch64-linux-android --lib
 OUT="$ROOT/native/android/src/main/jniLibs/arm64-v8a"

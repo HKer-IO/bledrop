@@ -80,6 +80,11 @@
             android:name=".ReceiveService"
             android:exported="false"
             android:foregroundServiceType="connectedDevice" />
+        <activity
+            android:name=".LicensesActivity"
+            android:exported="false"
+            android:label="@string/licenses_title"
+            android:theme="@style/Theme.Sidepass.Home" />
         <!-- The widget's tap. Nothing to show: it flips the switch and leaves. -->
         <activity
             android:name=".ReceiveToggleActivity"

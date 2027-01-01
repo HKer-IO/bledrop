@@ -253,5 +253,17 @@
             android:gravity="center"
             android:text="@string/home_share_note"
             android:textSize="13sp" />
+
+        <TextView
+            android:id="@+id/licenses"
+            style="@style/Sheet.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:gravity="center"
+            android:minHeight="48dp"
+            android:paddingHorizontal="16dp"
+            android:text="@string/licenses_title"
+            android:textSize="13sp" />
     </LinearLayout>
 </ScrollView>

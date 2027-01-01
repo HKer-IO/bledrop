@@ -31,6 +31,10 @@ echo "sdk.dir=$HOME/Library/Android/sdk" > local.properties
 
 Results land in `build/test-results/testDebugUnitTest/`. The unit tests run from this module, and read the shared vectors from `../../vectors/`: `V3BulkTest` reads `v3-files.json`, and `RulesTest` reads `bulk-url.json`. `CharacterizationTest` compares the URL and address rules with `src/test/golden/urlRules.txt`; run it with `BLEDROP_UPDATE_GOLDEN=1` to rewrite the golden after an intended change.
 
+The build also needs `python3`: it runs `scripts/third-party-licenses.py` to make the app's Open-source licenses screen.
+
+For Google Play, `scripts/android-release.sh` builds the signed bundle; the steps, the store listing (in `app/src/main/play/`) and the Console's forms are in [`docs/play-store.md`](../../docs/play-store.md).
+
 The v3 bench (`MainActivity`) sends, pairs and goes direct to a receiver named by its INFO `device_id` prefix; see [`app/README.md`](app/README.md#v3-bench).
 
 ## Errors

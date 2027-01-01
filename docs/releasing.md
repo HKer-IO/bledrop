@@ -41,18 +41,16 @@ AUR package.
 | Linux | `native/linux/package.sh` (tarball), `native/linux/packaging/build.sh` (`.deb`, `.rpm`, Arch) | None |
 | Omarchy plugin and AUR | [`contrib/omarchy-bledrop/RELEASING.md`](../contrib/omarchy-bledrop/RELEASING.md) | None |
 | iPhone | Xcode: Product › Archive, then upload to App Store Connect | The project's Apple Developer team (`Signing.local.xcconfig`) |
-| Android | `./gradlew :app:assembleRelease` or `:app:bundleRelease` | Not set up: there is no release signing config yet |
+| Android | `scripts/android-release.sh`: a signed `app-release.aab` for Google Play | Needs the upload key: [`play-store.md`](play-store.md) |
 | Windows | `cargo build --release` in `native/windows` | Not set up |
 
 ## Missing before a public binary release
 
-- **Android release signing**: a signing config that reads its keystore from outside
-  the repository (environment or `~/.gradle/gradle.properties`). The application ID,
-  `org.bledrop.app`, cannot change once the app is on Google Play.
 - **Third-party licenses in the binaries**: MIT and Apache-2.0 dependencies require
-  their license texts to ship with the app. Generate them (for example with
-  [cargo-about](https://github.com/EmbarkStudios/cargo-about) for the Rust crates,
-  and the Gradle and SwiftPM equivalents) and show them in each app's About.
+  their license texts to ship with the app. The Android app has them (its
+  Open-source licenses screen, from `scripts/third-party-licenses.py`); the Mac,
+  iPhone, Linux and Windows apps do not yet. The same script's crate half can
+  serve them.
 - **Release builds in CI**, so a tagged commit produces the artifacts and their
   checksums without a maintainer's machine.
 - **Windows signing**, or users will see SmartScreen warnings.

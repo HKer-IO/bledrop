@@ -19,6 +19,16 @@ First public release of the source.
 - Translations in English, German, Spanish, French, Japanese, Korean, Brazilian
   Portuguese, and Simplified and Traditional Chinese, from one catalog in `i18n/`.
 
+### Android
+
+- Ready for Google Play: the native library uses 16 KB pages, release builds sign with
+  an upload key kept outside the repository (`scripts/android-upload-key.sh`,
+  `scripts/android-release.sh`), and the store listing, a privacy policy
+  ([`PRIVACY.md`](PRIVACY.md)) and the Console checklist
+  ([`docs/play-store.md`](docs/play-store.md)) are in the repository.
+- An Open-source licenses screen, linked from the bottom of the home screen, with the
+  notices of every library built into the app.
+
 ### Security
 
 - Core: `p256` 0.13 → 0.14, which moves `crypto-bigint` from 0.5 to 0.7 and so fixes

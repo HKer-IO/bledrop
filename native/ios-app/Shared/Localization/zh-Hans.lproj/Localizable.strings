@@ -25,6 +25,7 @@
 "home_cant_receive" = "暂时无法接收";
 "home_receive_background" = "在后台接收";
 "home_share_note" = "在其他应用中点“分享”也能发送。";
+"licenses_title" = "开源许可";
 "receive_identity" = "正在以 %1$@ 接收，密钥 %2$@。";
 "receive_needs_permission" = "请允许“附近的设备”权限，其他设备才能找到这部手机。";
 "receive_needs_notifications" = "Sidepass 需要通知权限，以便在保留内容前询问。";

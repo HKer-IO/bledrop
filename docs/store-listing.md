@@ -71,12 +71,11 @@ Install Sidepass on your phone, run the receiver on your computer, and keep the 
 
 ## Google Play
 
-**Title (≤50):** Sidepass — phone to computer
-
-**Short description (≤80):**  
-Send links, text, and files from your phone to a nearby computer.
-
-**Full description:** same body as iOS Description above.
+The listing that goes to Play (title, descriptions, icon, feature graphic, screenshots,
+release notes) is in [`native/android/app/src/main/play/`](../native/android/app/src/main/play/),
+and the steps and Console answers are in [`play-store.md`](play-store.md). It replaces the
+draft that was here: Play's title limit is 30 characters, and the app now pairs with a
+6-digit code, takes passwords only to paired devices, and receives from computers too.
 
 ## Product notes for publish checklist
 
